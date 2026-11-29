@@ -1,5 +1,105 @@
 [
   {
+    "id": "news-f44401c63344",
+    "title": "Giả danh công an rồi dùng AI chỉnh ảnh sổ đỏ của người khác để lừa đảo",
+    "summary": "Nam thanh niên tự nhận là cán bộ công an, nhận vơ một thửa đất của người khác là đất của gia đình mình rồi lấy 250 triệu đồng tiền đặt cọc mua đất, sau đó dùng ChatGPT làm giả thành thửa đất đứng tên vợ chồng bị hại rồi gửi qua Zalo cho bị hại xem.",
+    "sourceUrl": "https://tuoitre.vn/gia-danh-cong-an-roi-dung-ai-chinh-anh-so-do-cua-nguoi-khac-de-lua-dao-100261128132447206.htm",
+    "sourceName": "Tuổi Trẻ Pháp Luật",
+    "category": "Đất đai",
+    "publishedDate": "2026-11-29",
+    "scrapedAt": "2026-11-29T10:37:38+07:00"
+  },
+  {
+    "id": "news-15f44c27d414",
+    "title": "Nhà ở xã hội đã có sổ đỏ: Có được tự do bán lại theo cơ chế thị trường sau 1-7-2027?",
+    "summary": "Luật Nhà ở 2026 đã có sự thay đổi đáng chú ý trong chính sách bán lại nhà ở xã hội (NOXH). Nếu như Luật Nhà ở 2014 và Luật Nhà ở 2023 cho phép người dân mua bán lại NOXH theo cơ chế thị trường sau khi đáp ứng đủ điều kiện luật định, thì quy định mới giới hạn đối tượng được nhận chuyển nhượng.",
+    "sourceUrl": "https://tuoitre.vn/nha-o-xa-hoi-da-co-so-do-co-duoc-tu-do-ban-lai-theo-co-che-thi-truong-sau-1-7-2027-100261128115436612.htm",
+    "sourceName": "Tuổi Trẻ Pháp Luật",
+    "category": "Đất đai",
+    "publishedDate": "2026-11-29",
+    "scrapedAt": "2026-11-29T10:37:38+07:00"
+  },
+  {
+    "id": "news-8ee1f1c338ae",
+    "title": "Từ 15-12, chung cư phải có hệ thống báo cháy, chữa cháy tự động tại khu vực sạc xe điện",
+    "summary": "Từ tháng 12-2026, nhiều chính sách mới chính thức có hiệu lực, như yêu cầu an toàn khu vực sạc xe điện trong chung cư, ngân hàng được làm đại lý quản lý tài sản bảo đảm của trái phiếu doanh nghiệp, bổ sung các trường hợp người nước ngoài không phải xin giấy phép lao động...",
+    "sourceUrl": "https://tuoitre.vn/tu-15-12-chung-cu-phai-co-he-thong-bao-chay-chua-chay-tu-dong-tai-khu-vuc-sac-xe-dien-100261128095836796.htm",
+    "sourceName": "Tuổi Trẻ Pháp Luật",
+    "category": "Chính sách mới",
+    "publishedDate": "2026-11-29",
+    "scrapedAt": "2026-11-29T10:37:38+07:00"
+  },
+  {
+    "id": "news-fd986685129a",
+    "title": "Cận cảnh khu đất thuộc 15 thửa đất ở hồ Sông Ray đang bị thanh tra",
+    "summary": "UBND thành phố Đồng Nai giao Thanh tra thành phố khẩn trương thanh tra việc chấp hành pháp luật về đất đai, xây dựng đối với 15 thửa đất ở hồ Sông Ray.",
+    "sourceUrl": "https://thanhnien.vn/can-canh-khu-dat-thuoc-15-thua-dat-o-ho-song-ray-dang-bi-thanh-tra-185261128130616553.htm",
+    "sourceName": "Báo Thanh Niên - Thời Sự Pháp Luật",
+    "category": "Chính sách mới",
+    "publishedDate": "2026-11-28",
+    "scrapedAt": "2026-11-29T10:37:39+07:00"
+  },
+  {
+    "id": "news-a8b7b330e87f",
+    "title": "Dự án nhà ở xã hội của doanh nghiệp thuộc Mường Thanh: giá tạm tính 25 triệu đồng/m2",
+    "summary": "(Dân trí) - Dự án nhà ở xã hội Thanh Hà B - Cienco 5 (Hà Nội) có quy mô 2.800 căn hộ, trong đó hơn 2.300 căn nhà ở xã hội. Giá bán bình quân tạm tính khoảng 25 triệu đồng/m2.",
+    "sourceUrl": "https://dantri.com.vn/bat-dong-san/du-an-nha-o-xa-hoi-cua-doanh-nghiep-thuoc-muong-thanh-gia-tam-tinh-25-trieu-dongm2-20261128151228361.htm",
+    "sourceName": "Báo Dân Trí - Bất Động Sản",
+    "category": "Đất đai",
+    "publishedDate": "2026-11-28",
+    "scrapedAt": "2026-11-29T10:37:37+07:00"
+  },
+  {
+    "id": "news-c24b54fde288",
+    "title": "TPHCM đặt mục tiêu tăng khoảng 200.000 căn nhà ở xã hội gần metro",
+    "summary": "(Dân trí) - Số căn này đặt trong chiến lược phát triển nhà ở gắn với việc làm và hạ tầng giai đoạn 2026-2030 của TPHCM, ưu tiên gần nơi có việc làm, ga metro và đầu mối giao thông công cộng.",
+    "sourceUrl": "https://dantri.com.vn/bat-dong-san/tphcm-dat-muc-tieu-tang-khoang-200000-can-nha-o-xa-hoi-gan-metro-20261128114357789.htm",
+    "sourceName": "Báo Dân Trí - Bất Động Sản",
+    "category": "Đất đai",
+    "publishedDate": "2026-11-28",
+    "scrapedAt": "2026-11-29T10:37:37+07:00"
+  },
+  {
+    "id": "news-1b82eaba3ccb",
+    "title": "Chủ căn hộ cũ có thể nhận tiền, đất khi chung cư bị phá dỡ",
+    "summary": "(Dân trí) - Từ ngày 1/7/2027, chủ sở hữu nhà chung cư cũ được lựa chọn nhận nhà tái định cư, nhà ở xã hội, tiền hoặc quyền sử dụng đất khi cải tạo, xây dựng lại chung cư.",
+    "sourceUrl": "https://dantri.com.vn/bat-dong-san/chu-can-ho-cu-co-the-nhan-tien-dat-khi-chung-cu-bi-pha-do-20261128104902494.htm",
+    "sourceName": "Báo Dân Trí - Bất Động Sản",
+    "category": "Đất đai",
+    "publishedDate": "2026-11-28",
+    "scrapedAt": "2026-11-29T10:37:37+07:00"
+  },
+  {
+    "id": "news-0eb119d63ac4",
+    "title": "Lật tẩy chiêu trò giả danh công an, dùng AI sửa sổ đỏ để lừa đảo",
+    "summary": "(Dân trí) - Tự xưng là cán bộ công an, một người đàn ông 33 tuổi ở Đắk Lắk đã sử dụng trí tuệ nhân tạo (AI) để chỉnh sửa sổ đỏ, qua đó lừa đảo, chiếm đoạt 250 triệu đồng tiền đặt cọc mua đất.",
+    "sourceUrl": "https://dantri.com.vn/phap-luat/lat-tay-chieu-tro-gia-danh-cong-an-dung-ai-sua-so-do-de-lua-dao-20261128182233031.htm",
+    "sourceName": "Báo Dân Trí - Pháp Luật",
+    "category": "Đất đai",
+    "publishedDate": "2026-11-28",
+    "scrapedAt": "2026-11-29T10:37:35+07:00"
+  },
+  {
+    "id": "news-5a16efefdfdc",
+    "title": "TP HCM muốn giãn dân, mỗi cực đô thị phải tạo việc làm",
+    "summary": "Quy hoạch đa cực chỉ hiệu quả khi mỗi khu vực mới có việc làm, dịch vụ và hạ tầng đủ sức giữ chân cư dân, thay vì chỉ tạo thêm nơi ở, theo chuyên gia.",
+    "sourceUrl": "https://vnexpress.net/tp-hcm-muon-gian-dan-moi-cuc-do-thi-phai-tao-viec-lam-5150008.html",
+    "sourceName": "VnExpress Bất Động Sản",
+    "category": "Đất đai",
+    "publishedDate": "2026-11-28",
+    "scrapedAt": "2026-11-29T10:37:33+07:00"
+  },
+  {
+    "id": "news-7bbcda14c465",
+    "title": "Đất chưa có sổ đỏ vẫn có thể tách thửa từ 1/7/2027",
+    "summary": "Luật Đất đai sửa đổi mở rộng điều kiện tách, hợp thửa đất, yêu cầu đủ điều kiện cấp giấy chứng nhận thay vì phải có sổ như trước đây.",
+    "sourceUrl": "https://vnexpress.net/dat-chua-co-so-do-van-co-the-tach-thua-tu-1-7-2027-5149954.html",
+    "sourceName": "VnExpress Bất Động Sản",
+    "category": "Đất đai",
+    "publishedDate": "2026-11-28",
+    "scrapedAt": "2026-11-29T10:37:33+07:00"
+  },
+  {
     "id": "news-de8826395dae",
     "title": "'Cơ ngơi' kinh doanh của thầy dạy làm giàu Master Anh Đức vừa bị bắt, giàu cỡ nào?",
     "summary": "Trước khi bị bắt về hành vi trốn thuế, Nguyễn Anh Đức (thường được biết đến với tên gọi Master Anh Đức) đã tham gia sáng lập ít nhất 4 doanh nghiệp trong lĩnh vực bất động sản và đào tạo, với tổng vốn điều lệ đăng ký qua các lần công bố đạt 22 tỉ đồng.",
@@ -698,105 +798,5 @@
     "category": "Đất đai",
     "publishedDate": "2026-11-24",
     "scrapedAt": "2026-11-25T12:21:27+07:00"
-  },
-  {
-    "id": "news-78153bbc3958",
-    "title": "Loạt quy định người dân cần lưu ý về mua bán nhà đất từ tháng 7/2027",
-    "summary": "(Dân trí) - Luật Kinh doanh bất động sản mới quy định nhiều nội dung liên quan đến hợp đồng mua bán nhà đất, trách nhiệm của chủ đầu tư, quyền lợi người mua nhà và hoạt động môi giới.",
-    "sourceUrl": "https://dantri.com.vn/bat-dong-san/loat-quy-dinh-nguoi-dan-can-luu-y-ve-mua-ban-nha-dat-tu-thang-72027-20261124073019712.htm",
-    "sourceName": "Báo Dân Trí - Bất Động Sản",
-    "category": "Đất đai",
-    "publishedDate": "2026-11-24",
-    "scrapedAt": "2026-11-24T13:53:35+07:00"
-  },
-  {
-    "id": "news-f10394c67b53",
-    "title": "Nhà cả tỷ đồng vẫn ngập nước và lý do bất động sản cần thay đổi theo chuẩn",
-    "summary": "(Dân trí) - Ngập lụt, sụt lún và nắng nóng cực đoan gia tăng áp lực lên thị trường bất động sản. ESG trở thành giải pháp giúp công trình thích ứng khí hậu, tiết kiệm chi phí và duy trì giá trị dài hạn.",
-    "sourceUrl": "https://dantri.com.vn/kinh-doanh/nha-ca-ty-dong-van-ngap-nuoc-va-ly-do-bat-dong-san-can-thay-doi-theo-chuan-20261123081741591.htm",
-    "sourceName": "Báo Dân Trí - Bất Động Sản",
-    "category": "Đất đai",
-    "publishedDate": "2026-11-24",
-    "scrapedAt": "2026-11-24T13:53:35+07:00"
-  },
-  {
-    "id": "news-3e935fbd02a4",
-    "title": "Mua một được hai: Cơ hội nhân đôi tài sản khi mua Diamond Sky",
-    "summary": "(Dân trí) - Trong đầu tư bất động sản, giá trị tài sản không chỉ nằm ở khả năng sở hữu mà còn ở phương án khai thác, tiềm năng tích lũy trong dài hạn. Việc có thêm một căn hộ vì thế mở ra cơ hội đa dạng hóa tài sản và nguồn thu cho khách hàng.",
-    "sourceUrl": "https://dantri.com.vn/bat-dong-san/mua-mot-duoc-hai-co-hoi-nhan-doi-tai-san-khi-mua-diamond-sky-20261123180206274.htm",
-    "sourceName": "Báo Dân Trí - Bất Động Sản",
-    "category": "Đất đai",
-    "publishedDate": "2026-11-24",
-    "scrapedAt": "2026-11-24T13:53:35+07:00"
-  },
-  {
-    "id": "news-0cefab1ccdfb",
-    "title": "Bắt nhóm làm giả hơn 250 giấy tờ để 'chạy' suất mua nhà ở xã hội",
-    "summary": "Lợi dụng chính sách ưu đãi nhà ở xã hội dành cho người thu nhập thấp và sự thiếu hiểu biết pháp lý của người dân, 6 người tại Ninh Bình đã cấu kết làm giả hàng trăm giấy tờ để lừa nhận tiền đặt cọc.",
-    "sourceUrl": "https://tuoitre.vn/bat-nhom-lam-gia-hon-250-giay-to-de-chay-suat-mua-nha-o-xa-hoi-100261124111332332.htm",
-    "sourceName": "Tuổi Trẻ Pháp Luật",
-    "category": "Chính sách mới",
-    "publishedDate": "2026-11-24",
-    "scrapedAt": "2026-11-24T13:53:35+07:00"
-  },
-  {
-    "id": "news-c1d7a60a0e57",
-    "title": "Áp thuế 0,2% đất bỏ hoang từ 1-7-2027: Những nhóm sử dụng đất nào sẽ chịu thuế?",
-    "summary": "Quy định đánh thuế suất 0,2% đối với đất bỏ hoang vừa được Quốc hội thông qua và Luật Đất đai sửa đổi cũng quy định về đất bỏ hoang đã xác định những nhóm đối tượng sử dụng đất sẽ chịu mức thuế trên.",
-    "sourceUrl": "https://tuoitre.vn/ap-thue-02-dat-bo-hoang-tu-1-7-2027-nhung-nhom-su-dung-dat-nao-se-chiu-thue-100261122075357986.htm",
-    "sourceName": "Tuổi Trẻ Pháp Luật",
-    "category": "Thuế - Phí",
-    "publishedDate": "2026-11-24",
-    "scrapedAt": "2026-11-24T13:53:35+07:00"
-  },
-  {
-    "id": "news-8eff62918a55",
-    "title": "Cựu Phó Tổng giám đốc Bách Đạt An được giảm án tù, phải bồi thường 774 tỉ đồng",
-    "summary": "Bà Hoàng Thị Kim Châu, Phó Tổng giám đốc Công ty Bách Đạt An, được giảm án chung thân xuống 20 năm tù về tội tham ô tài sản; y án 20 năm tù tội lạm dụng tín nhiệm chiếm đoạt tài sản.",
-    "sourceUrl": "https://tuoitre.vn/cuu-pho-tong-giam-doc-bach-dat-an-duoc-giam-an-tu-phai-boi-thuong-774-ti-dong-100261123142437003.htm",
-    "sourceName": "Tuổi Trẻ Pháp Luật",
-    "category": "Chính sách mới",
-    "publishedDate": "2026-11-24",
-    "scrapedAt": "2026-11-24T13:53:35+07:00"
-  },
-  {
-    "id": "news-dc2c498f9922",
-    "title": "38 luật, 18 nghị quyết được thông qua: Người dân cần chú ý gì?",
-    "summary": "Tại Kỳ họp thứ 2, Quốc hội khóa XVI đã thông qua 38 luật và 18 nghị quyết. Trong số này có nhiều quy định liên quan trực tiếp đến quyền lợi, nghĩa vụ của người dân, từ việc cấp sổ đỏ, mua nhà dự án đến ngày nghỉ lễ, chính sách thuế và bảo vệ sức khỏe...",
-    "sourceUrl": "https://tuoitre.vn/38-luat-18-nghi-quyet-duoc-thong-qua-nguoi-dan-can-chu-y-gi-100261123095415339.htm",
-    "sourceName": "Tuổi Trẻ Pháp Luật",
-    "category": "Thuế - Phí",
-    "publishedDate": "2026-11-24",
-    "scrapedAt": "2026-11-24T13:53:35+07:00"
-  },
-  {
-    "id": "news-406d343ec467",
-    "title": "Đổi tình thân lấy... bản án chung thân vì tranh chấp đất",
-    "summary": "(Dân trí) - Từ những mâu thuẫn trong việc phân chia đất đai, tranh chấp ranh giới và lối đi, hai người đàn ông đã ra tay sát hại người thân, phải trả giá bằng bản án tù chung thân.",
-    "sourceUrl": "https://dantri.com.vn/phap-luat/doi-tinh-than-lay-ban-an-chung-than-vi-tranh-chap-dat-20261124084639431.htm",
-    "sourceName": "Báo Dân Trí - Pháp Luật",
-    "category": "Tranh chấp",
-    "publishedDate": "2026-11-24",
-    "scrapedAt": "2026-11-24T13:53:34+07:00"
-  },
-  {
-    "id": "news-c71288adfee0",
-    "title": "Lật tẩy chiêu trò “cắt lỗ” gây nhiễu loạn thị trường bất động sản",
-    "summary": "(Dân trí) - Những tin rao bán nhà đất gắn mác “cắt lỗ”, “ngộp ngân hàng” xuất hiện dày đặc. Tuy nhiên, theo các chuyên gia, không ít trường hợp chỉ là chiêu quảng cáo nhằm thu hút khách hàng.",
-    "sourceUrl": "https://dantri.com.vn/bat-dong-san/lat-tay-chieu-tro-cat-lo-gay-nhieu-loan-thi-truong-bat-dong-san-20261123202233751.htm",
-    "sourceName": "Báo Dân Trí - Bất Động Sản",
-    "category": "Đất đai",
-    "publishedDate": "2026-11-23",
-    "scrapedAt": "2026-11-24T13:53:35+07:00"
-  },
-  {
-    "id": "news-595b9c3fd86e",
-    "title": "Một phần khu đất từng quy hoạch dự án Hello Kitty sắp được đấu giá",
-    "summary": "(Dân trí) - Khu đất rộng 2.678m2 tại số 153 Yên Phụ, ven Hồ Tây, từng thuộc dự án công viên Sanrio Hello Kitty World Hanoi, đang được Hà Nội chuẩn bị đấu giá với giá khởi điểm khoảng 305,86 tỷ đồng.",
-    "sourceUrl": "https://dantri.com.vn/bat-dong-san/mot-phan-khu-dat-tung-quy-hoach-du-an-hello-kitty-sap-duoc-dau-gia-20261123192722066.htm",
-    "sourceName": "Báo Dân Trí - Bất Động Sản",
-    "category": "Đất đai",
-    "publishedDate": "2026-11-23",
-    "scrapedAt": "2026-11-24T13:53:35+07:00"
   }
 ]
