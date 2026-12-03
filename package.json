@@ -11,6 +11,8 @@
     "scrape": "python scripts/legal_scraper.py"
   },
   "dependencies": {
+    "@google/genai": "^3.6.1",
+    "@netlify/functions": "^6.1.2",
     "lucide-react": "^0.454.0",
     "next": "14.2.16",
     "react": "^18.3.1",

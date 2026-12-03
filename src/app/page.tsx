@@ -1,10 +1,12 @@
 import React from "react";
 import {
   BookOpenCheck,
+  Bot,
   Calculator,
   FileCheck2,
   GitBranch,
   Landmark,
+  MessageSquarePlus,
   Newspaper,
   Scale,
   ShieldCheck,
@@ -12,6 +14,8 @@ import {
 import ProceduresHub from "@/components/ProceduresHub";
 import FeeCalculator from "@/components/FeeCalculator";
 import LegalNewsSection from "@/components/LegalNewsSection";
+import LandLawAssistant from "@/components/LandLawAssistant";
+import FeedbackFormSection from "@/components/FeedbackFormSection";
 import proceduresData from "../../data/procedures.json";
 import legalNewsData from "../../data/legal_news.json";
 import type { LegalNewsItem, Procedure } from "@/types/legal";
@@ -55,11 +59,25 @@ export default function HomePage() {
               Tính Thuế & Phí
             </a>
             <a
+              href="#tro-ly-ai-nha-dat"
+              className="inline-flex items-center gap-1.5 hover:text-amber-600"
+            >
+              <Bot className="h-4 w-4 text-amber-600" />
+              Hỏi AI
+            </a>
+            <a
               href="#tin-tuc-phap-luat"
               className="inline-flex items-center gap-1.5 hover:text-amber-600"
             >
               <Newspaper className="h-4 w-4 text-amber-600" />
               Tin Pháp Luật ({news.length})
+            </a>
+            <a
+              href="#gop-y-lien-he"
+              className="inline-flex items-center gap-1.5 hover:text-emerald-700"
+            >
+              <MessageSquarePlus className="h-4 w-4 text-emerald-600" />
+              Góp ý
             </a>
           </nav>
         </div>
@@ -98,6 +116,13 @@ export default function HomePage() {
                 >
                   <Calculator className="h-4 w-4 text-amber-400" />
                   Tính Thuế & Phí Sang Tên
+                </a>
+                <a
+                  href="#tro-ly-ai-nha-dat"
+                  className="inline-flex items-center gap-2 rounded-xl border border-amber-400/40 bg-amber-500/15 px-5 py-3 text-sm font-bold text-amber-300 transition hover:bg-amber-500/25"
+                >
+                  <Bot className="h-4 w-4 text-amber-300" />
+                  Hỏi Trợ lý AI 24/7
                 </a>
               </div>
             </div>
@@ -144,9 +169,11 @@ export default function HomePage() {
 
       {/* Main Content Container */}
       <main className="mx-auto max-w-7xl space-y-12 px-4 py-10 sm:px-6 lg:px-8">
+        <LandLawAssistant />
         <ProceduresHub procedures={procedures} />
         <FeeCalculator />
         <LegalNewsSection news={news} />
+        <FeedbackFormSection />
       </main>
 
       {/* Footer */}

@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useMemo, useState } from "react";
+import React, { useCallback, useEffect, useMemo, useState } from "react";
 import {
   Bot,
   Calendar,
@@ -24,98 +24,61 @@ export default function LegalNewsSection({ news }: LegalNewsSectionProps) {
   const [searchInput, setSearchInput] = useState<string>("");
   const [searchQuery, setSearchQuery] = useState<string>("");
   const [isRefreshing, setIsRefreshing] = useState<boolean>(false);
+  const [liveUpdatedAt, setLiveUpdatedAt] = useState<string>("");
+  const [liveCount, setLiveCount] = useState<number>(0);
 
-  const refreshLiveNews = async () => {
+  const refreshLiveNews = useCallback(async (forceFresh = false) => {
     setIsRefreshing(true);
     try {
-      // 1. Pull latest daily scraped JSON from GitHub repo
-      const ghRes = await fetch(
-        "https://raw.githubusercontent.com/robin148148/tra-cuu-thu-tuc-nha-dat/main/data/legal_news.json?t=" +
-          Date.now()
-      );
-      if (ghRes.ok) {
-        const ghData = await ghRes.json();
-        if (Array.isArray(ghData) && ghData.length > 0) {
+      // Gọi Netlify Serverless Function + Durable Edge Cache (/api/live-legal-news)
+      const url = forceFresh
+        ? `/api/live-legal-news?t=${Date.now()}`
+        : "/api/live-legal-news";
+      const res = await fetch(url);
+      if (res.ok) {
+        const data = (await res.json()) as {
+          updatedAt?: string;
+          items?: LegalNewsItem[];
+        };
+        if (data?.items && Array.isArray(data.items) && data.items.length > 0) {
+          setLiveCount(data.items.length);
+          if (data.updatedAt) {
+            setLiveUpdatedAt(data.updatedAt.replace("T", " ").slice(0, 16) + " (GMT+7)");
+          }
           setArticles((prev) => {
-            const existingUrls = new Set(prev.map((p) => p.sourceUrl));
-            const newFromGh = ghData.filter(
-              (item: LegalNewsItem) =>
-                item?.sourceUrl && !existingUrls.has(item.sourceUrl)
+            const seenUrls = new Set<string>();
+            const seenTitles = new Set<string>();
+            const merged: LegalNewsItem[] = [];
+            for (const item of [...data.items!, ...prev]) {
+              const u = item?.sourceUrl || "";
+              const t = (item?.title || "").toLowerCase().trim();
+              if (!u || seenUrls.has(u) || seenTitles.has(t)) continue;
+              seenUrls.add(u);
+              seenTitles.add(t);
+              merged.push(item);
+            }
+            merged.sort((a, b) =>
+              (b.publishedDate || "").localeCompare(a.publishedDate || "")
             );
-            return [...newFromGh, ...prev];
+            return merged.slice(0, 100);
           });
         }
       }
-
-      // 2. Also fetch live RSS items
-      const res = await fetch(
-        "https://api.rss2json.com/v1/api.json?rss_url=" +
-          encodeURIComponent("https://vnexpress.net/rss/phap-luat.rss")
-      );
-      if (res.ok) {
-        const data = await res.json();
-        if (data?.items && Array.isArray(data.items)) {
-          const keywords = [
-            "đất",
-            "sổ đỏ",
-            "sổ hồng",
-            "thừa kế",
-            "di chúc",
-            "tặng cho",
-            "chuyển nhượng",
-            "nhà",
-            "bất động sản",
-            "thuế",
-            "công chứng",
-            "tranh chấp",
-          ];
-          const liveItems: LegalNewsItem[] = data.items
-            .filter((it: { title?: string; description?: string }) => {
-              const text = `${it.title ?? ""} ${it.description ?? ""}`.toLowerCase();
-              return keywords.some((kw) => text.includes(kw));
-            })
-            .map(
-              (
-                it: {
-                  title: string;
-                  description?: string;
-                  link: string;
-                  pubDate?: string;
-                },
-                idx: number
-              ) => ({
-                id: `live-${idx}-${Date.now()}`,
-                title: it.title,
-                summary: (it.description || "")
-                  .replace(/<[^>]+>/g, " ")
-                  .replace(/\s+/g, " ")
-                  .trim()
-                  .slice(0, 280),
-                sourceUrl: it.link,
-                sourceName: "VnExpress Pháp Luật (Trực tiếp)",
-                category: "Chính sách mới",
-                publishedDate: (it.pubDate || "").slice(0, 10) || "Hôm nay",
-                scrapedAt: new Date().toISOString(),
-              })
-            );
-
-          if (liveItems.length > 0) {
-            setArticles((prev) => {
-              const existingUrls = new Set(prev.map((p) => p.sourceUrl));
-              const uniqueNew = liveItems.filter(
-                (li) => !existingUrls.has(li.sourceUrl)
-              );
-              return [...uniqueNew, ...prev];
-            });
-          }
-        }
-      }
     } catch {
-      // Fallback silently to pre-scraped static JSON
+      // Giữ nguyên dữ liệu tĩnh dự phòng nếu ngoại tuyến
     } finally {
       setIsRefreshing(false);
     }
-  };
+  }, []);
+
+  // Tự động quét tin pháp luật thời gian thực ngay khi mở trang và làm mới mỗi 10 phút
+  useEffect(() => {
+    refreshLiveNews(false);
+    const timer = setInterval(() => {
+      refreshLiveNews(false);
+    }, 10 * 60 * 1000);
+    return () => clearInterval(timer);
+  }, [refreshLiveNews]);
 
   const categories = useMemo(() => {
     const unique = Array.from(new Set(articles.map((item) => item.category)));
@@ -187,22 +150,15 @@ export default function LegalNewsSection({ news }: LegalNewsSectionProps) {
           <div>
             <div className="inline-flex items-center gap-2 rounded-full bg-slate-900 px-3 py-1 text-xs font-semibold text-amber-400">
               <Bot className="h-3.5 w-3.5" />
-              GitHub Actions Scraper &bull; Cập nhật tự động 06:00 sáng hàng ngày
+              Netlify Live RSS &bull; Tự động cập nhật thời gian thực (mỗi 10 phút)
             </div>
             <h2 className="mt-2 flex items-center gap-2.5 text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
               <Newspaper className="h-7 w-7 text-amber-600" />
-              Điểm Tin Pháp Luật Đất Đai & Văn Bản Mới
+              Điểm Tin Pháp Luật Đất Đai &amp; Văn Bản Mới
             </h2>
             <p className="mt-1 text-sm text-slate-600">
-              Dữ liệu được thu thập tự động bởi{" "}
-              <code className="rounded bg-slate-100 px-1.5 py-0.5 text-xs font-mono text-slate-800">
-                scripts/legal_scraper.py
-              </code>{" "}
-              từ các nguồn báo chí pháp luật chính thống và lưu tại{" "}
-              <code className="rounded bg-slate-100 px-1.5 py-0.5 text-xs font-mono text-slate-800">
-                /data/legal_news.json
-              </code>
-              .
+              Tự động tổng hợp trực tiếp từ 6 chuyên mục Pháp luật &amp; Bất động sản chính thống (VnExpress, Dân Trí, Tuổi Trẻ, Thanh Niên) qua Netlify Function &amp; Edge Cache.
+              {liveCount > 0 ? ` Đã nạp ${liveCount} tin mới nhất.` : ""}
             </p>
           </div>
 
@@ -211,11 +167,13 @@ export default function LegalNewsSection({ news }: LegalNewsSectionProps) {
               <RefreshCw
                 className={`h-3.5 w-3.5 ${isRefreshing ? "animate-spin" : ""}`}
               />
-              Đồng bộ gần nhất: {latestScrapeTime}
+              {liveUpdatedAt
+                ? `Thực tế: ${liveUpdatedAt}`
+                : `Đồng bộ gần nhất: ${latestScrapeTime}`}
             </div>
             <button
               type="button"
-              onClick={refreshLiveNews}
+              onClick={() => refreshLiveNews(true)}
               disabled={isRefreshing}
               className="inline-flex items-center gap-1.5 rounded-xl bg-slate-900 px-3.5 py-2 text-xs font-semibold text-amber-400 transition hover:bg-slate-800 disabled:opacity-60"
             >
