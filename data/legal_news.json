@@ -1,5 +1,205 @@
 [
   {
+    "id": "news-0f01981a2dc8",
+    "title": "Quảng Ngãi thanh tra toàn diện dự án có lô đất ‘chỉ tồn tại trên sổ đỏ’",
+    "summary": "Tỉnh Quảng Ngãi thanh tra toàn diện việc thực hiện dự án khu dân cư Cây Trắc, nơi có lô đất mà ông Đặng Huy Dũng trúng đấu giá, được cấp sổ đỏ nhưng không tồn tại trên thực địa mà Báo Tuổi Trẻ phản ánh nhiều lần.",
+    "sourceUrl": "https://tuoitre.vn/quang-ngai-thanh-tra-toan-dien-du-an-co-lo-dat-chi-ton-tai-tren-so-do-100261210153131908.htm",
+    "sourceName": "Tuổi Trẻ Pháp Luật",
+    "category": "Đất đai",
+    "publishedDate": "2026-12-10",
+    "scrapedAt": "2026-12-10T18:12:04+07:00"
+  },
+  {
+    "id": "news-d774deb2ee5a",
+    "title": "Bị cắt nước vì nợ phí bảo trì, chủ căn hộ chung cư 24AB đòi bồi thường bất thành",
+    "summary": "Bị ngừng cấp nước sinh hoạt vì không đóng phí bảo trì trong thời gian dài, chủ một căn hộ tại chung cư 24AB (phường 25, quận Bình Thạnh cũ, TP.HCM) khởi kiện yêu cầu ban quản trị và đơn vị quản lý vận hành bồi thường. Cấp sơ thẩm chấp nhận, tuy nhiên tòa phúc thẩm đã bác yêu cầu đòi bồi thường của chủ căn hộ.",
+    "sourceUrl": "https://tuoitre.vn/bi-cat-nuoc-vi-no-phi-bao-tri-chu-can-ho-chung-cu-24ab-doi-boi-thuong-bat-thanh-100261210141254586.htm",
+    "sourceName": "Tuổi Trẻ Pháp Luật",
+    "category": "Tranh chấp",
+    "publishedDate": "2026-12-10",
+    "scrapedAt": "2026-12-10T18:12:04+07:00"
+  },
+  {
+    "id": "news-5862b1335a09",
+    "title": "Đất đã chuyển nhượng vẫn bán cho người khác, giám đốc lãnh án tù",
+    "summary": "Dùng pháp nhân công ty bán đất đã chuyển nhượng, nhận tiền đặt cọc đất không thuộc sở hữu rồi chiếm đoạt hơn 1,8 tỉ đồng, thêm hành vi trốn thuế, Nguyễn Hữu Huy (31 tuổi, Giám đốc Công ty TNHH Thương mại Dịch vụ Hoàng Thổ) bị tòa phạt tổng cộng 13 năm tù.",
+    "sourceUrl": "https://tuoitre.vn/dat-da-chuyen-nhuong-van-ban-cho-nguoi-khac-giam-doc-lanh-an-tu-100261210133855005.htm",
+    "sourceName": "Tuổi Trẻ Pháp Luật",
+    "category": "Thuế - Phí",
+    "publishedDate": "2026-12-10",
+    "scrapedAt": "2026-12-10T18:12:04+07:00"
+  },
+  {
+    "id": "news-21f6f5434361",
+    "title": "Dự kiến ngày 11-12 xử phúc thẩm vụ tranh chấp thừa kế gia đình cố nghệ sĩ Vũ Linh",
+    "summary": "Theo dự kiến, ngày 11-12, Tòa phúc thẩm TAND tối cao tại TP.HCM sẽ mở lại phiên tòa xét xử phúc thẩm vụ tranh chấp thừa kế giữa nguyên đơn là bà Võ Thị Hồng Nhung (63 tuổi, em gái cố nghệ sĩ Vũ Linh) và bị đơn là bà Võ Thị Hồng Loan (39 tuổi, con gái cố nghệ sĩ).",
+    "sourceUrl": "https://tuoitre.vn/du-kien-ngay-11-12-xu-phuc-tham-vu-tranh-chap-thua-ke-gia-dinh-co-nghe-si-vu-linh-100261209195430297.htm",
+    "sourceName": "Tuổi Trẻ Pháp Luật",
+    "category": "Thừa kế",
+    "publishedDate": "2026-12-10",
+    "scrapedAt": "2026-12-10T18:12:04+07:00"
+  },
+  {
+    "id": "news-3339d520686a",
+    "title": "Muốn làm nhanh hồ sơ đất đai phải qua 'cò': Khởi tố 31 bị can",
+    "summary": "Khi người dân có nhu cầu muốn rút ngắn thời gian nhận kết quả thì sẽ phải liên hệ, đưa một khoản tiền cho một số người \"cò\" làm hồ sơ đất, có mối quan hệ quen biết với cán bộ nhà nước, có thẩm quyền xử lý hồ sơ để tác động nhờ làm nhanh.",
+    "sourceUrl": "https://tuoitre.vn/muon-lam-nhanh-ho-so-dat-dai-phai-qua-co-khoi-to-31-bi-can-100261209180520271.htm",
+    "sourceName": "Tuổi Trẻ Pháp Luật",
+    "category": "Chính sách mới",
+    "publishedDate": "2026-12-10",
+    "scrapedAt": "2026-12-10T18:12:04+07:00"
+  },
+  {
+    "id": "news-ece4616eedaa",
+    "title": "Viện kiểm sát giữ nguyên quan điểm 'không trả lại nhà cho bị hại trong vụ Shark Thủy'",
+    "summary": "Sau nhiều ngày nghe các bị hại và luật sư đưa ra những căn cứ đòi lại nhà, viện kiểm sát cho rằng không có chứng cứ mới làm thay đổi bản chất vụ án Shark Thủy, giữ nguyên quan điểm không chấp nhận yêu cầu trả lại 23 bất động sản.",
+    "sourceUrl": "https://tuoitre.vn/vks-giu-nguyen-quan-diem-khong-tra-lai-nha-cho-bi-hai-trong-vu-shark-thuy-100261209165834888.htm",
+    "sourceName": "Tuổi Trẻ Pháp Luật",
+    "category": "Chính sách mới",
+    "publishedDate": "2026-12-10",
+    "scrapedAt": "2026-12-10T18:12:04+07:00"
+  },
+  {
+    "id": "news-3fff2512be51",
+    "title": "Hà Nội sắp có khu nhà ở xã hội hơn 6.257 tỷ đồng gần cầu Nhật Tân",
+    "summary": "(Dân trí) - Dự án Khu nhà ở xã hội Vĩnh Thanh có tổng vốn đầu tư dự kiến hơn 6.257 tỷ đồng, quy mô gần 14ha, gồm 1.820 căn hộ nhà ở xã hội và 844 căn hộ thương mại.",
+    "sourceUrl": "https://dantri.com.vn/bat-dong-san/ha-noi-sap-co-khu-nha-o-xa-hoi-hon-6257-ty-dong-gan-cau-nhat-tan-20261210145340813.htm",
+    "sourceName": "Báo Dân Trí - Bất Động Sản",
+    "category": "Đất đai",
+    "publishedDate": "2026-12-10",
+    "scrapedAt": "2026-12-10T18:12:03+07:00"
+  },
+  {
+    "id": "news-a65cb901b2ec",
+    "title": "Lãi vay chạm 6%, chỉ số giá nhà ở Anh tụt xuống đáy 3 năm",
+    "summary": "(Dân trí) - Lãi suất vay thế chấp neo cao khiến người mua chùn tay, đẩy chỉ số giá nhà tại Anh trong tháng 11 rơi xuống mức thấp nhất kể từ cuối năm 2023.",
+    "sourceUrl": "https://dantri.com.vn/bat-dong-san/lai-vay-cham-6-chi-so-gia-nha-o-anh-tut-xuong-day-3-nam-20261210083729988.htm",
+    "sourceName": "Báo Dân Trí - Bất Động Sản",
+    "category": "Đất đai",
+    "publishedDate": "2026-12-10",
+    "scrapedAt": "2026-12-10T18:12:03+07:00"
+  },
+  {
+    "id": "news-5c8522c6671b",
+    "title": "Nhà đất của bà Trương Mỹ Lan sau giảm giá còn gần 2,8 tỷ đồng/m2",
+    "summary": "(Dân trí) - Nhà đất tại số 123 Nguyễn Huệ, TPHCM, của bà Trương Mỹ Lan được giảm giá khoảng 8%, từ hơn 349 tỷ đồng xuống còn hơn 321 tỷ đồng, tương đương gần 2,8 tỷ đồng/m2.",
+    "sourceUrl": "https://dantri.com.vn/bat-dong-san/nha-dat-cua-ba-truong-my-lan-sau-giam-gia-con-gan-28-ty-dongm2-20261209140740597.htm",
+    "sourceName": "Báo Dân Trí - Bất Động Sản",
+    "category": "Đất đai",
+    "publishedDate": "2026-12-10",
+    "scrapedAt": "2026-12-10T18:12:03+07:00"
+  },
+  {
+    "id": "news-235839184e38",
+    "title": "Thợ chính 700.000 đồng/ngày vẫn khó thuê, nhiều người dân vỡ kế hoạch xây nhà đón Tết",
+    "summary": "(Dân trí) - Bước vào mùa cao điểm cuối năm 2026, thị trường xây dựng nhà ở dân dụng tại TPHCM rơi vào thế \"kẹt\" hiếm thấy.",
+    "sourceUrl": "https://dantri.com.vn/bat-dong-san/tho-chinh-700000-dongngay-van-kho-thue-nhieu-nguoi-dan-vo-ke-hoach-xay-nha-don-tet-20261209193014738.htm",
+    "sourceName": "Báo Dân Trí - Bất Động Sản",
+    "category": "Đất đai",
+    "publishedDate": "2026-12-10",
+    "scrapedAt": "2026-12-10T18:12:03+07:00"
+  },
+  {
+    "id": "news-3e3e6d8c5da9",
+    "title": "Luật sư nói việc “đạo diễn” vụ khai tử 8 người trong một gia đình",
+    "summary": "(Dân trí) - Luật sư Lê Minh Thái khai tự nghĩ ra cách làm giả chữ ký 8 người từ chối nhận di sản, giúp ba anh em Võ Doãn Tấn sang tên căn nhà thừa kế trị giá hơn 77 tỷ đồng.",
+    "sourceUrl": "https://dantri.com.vn/phap-luat/luat-su-noi-viec-dao-dien-vu-khai-tu-8-nguoi-trong-mot-gia-dinh-20261210173008681.htm",
+    "sourceName": "Báo Dân Trí - Pháp Luật",
+    "category": "Thừa kế",
+    "publishedDate": "2026-12-10",
+    "scrapedAt": "2026-12-10T18:12:01+07:00"
+  },
+  {
+    "id": "news-6b339c4f12c7",
+    "title": "Bác yêu cầu bồi thường 131 triệu đồng của cư dân bị cắt nước ở TPHCM",
+    "summary": "(Dân trí) - Chấp nhận kháng cáo của Ban quản trị chung cư 24AB và đơn vị vận hành, TAND TPHCM sửa án sơ thẩm, bác yêu cầu bồi thường 131 triệu đồng của cư dân bị ngừng cấp nước.",
+    "sourceUrl": "https://dantri.com.vn/phap-luat/bac-yeu-cau-boi-thuong-131-trieu-dong-cua-cu-dan-bi-cat-nuoc-o-tphcm-20261210142609220.htm",
+    "sourceName": "Báo Dân Trí - Pháp Luật",
+    "category": "Chính sách mới",
+    "publishedDate": "2026-12-10",
+    "scrapedAt": "2026-12-10T18:12:01+07:00"
+  },
+  {
+    "id": "news-f458447f11a2",
+    "title": "Bán đất không thuộc sở hữu và trốn thuế ở TPHCM, 2 bị cáo lĩnh án",
+    "summary": "(Dân trí) - Dùng pháp nhân công ty nhận tiền cọc đất không chính chủ và kê khai giá thấp nhằm trốn thuế khi chuyển nhượng nhiều thửa đất, hai bị cáo ở TPHCM bị tuyên phạt 15 năm và 13 năm tù.",
+    "sourceUrl": "https://dantri.com.vn/phap-luat/ban-dat-khong-thuoc-so-huu-va-tron-thue-o-tphcm-2-bi-cao-linh-an-20261210132837834.htm",
+    "sourceName": "Báo Dân Trí - Pháp Luật",
+    "category": "Thuế - Phí",
+    "publishedDate": "2026-12-10",
+    "scrapedAt": "2026-12-10T18:12:01+07:00"
+  },
+  {
+    "id": "news-c5b0c3b92a61",
+    "title": "Người mua vẫn khó tiếp cận nhà giá phù hợp vì lãi vay 16-18%",
+    "summary": "Lãi suất vay mua nhà thả nổi có nơi lên gần 16-18% mỗi năm, khiến người thu nhập trung bình khó tiếp cận nhà ở dù là phân khúc vừa túi tiền.",
+    "sourceUrl": "https://vnexpress.net/nguoi-mua-van-kho-tiep-can-nha-gia-phu-hop-vi-lai-vay-16-18-5154348.html",
+    "sourceName": "VnExpress Bất Động Sản",
+    "category": "Đất đai",
+    "publishedDate": "2026-12-10",
+    "scrapedAt": "2026-12-10T18:11:58+07:00"
+  },
+  {
+    "id": "news-f333ccf210e2",
+    "title": "Vụ đòi bồi thường vì bị cắt nước: Cư dân bất ngờ thua ở phúc thẩm",
+    "summary": "Cấp sơ thẩm tuyên bà Trang được bồi thường 131 triệu đồng vì bị Ban quản trị cắt nước sinh hoạt, song bất ngờ thua ở phúc thẩm khi tòa xác định bị đơn làm đúng quy định.",
+    "sourceUrl": "https://vnexpress.net/vu-doi-boi-thuong-vi-bi-cat-nuoc-cu-dan-bat-ngo-thua-o-phuc-tham-5154607.html",
+    "sourceName": "VnExpress Pháp Luật",
+    "category": "Chính sách mới",
+    "publishedDate": "2026-12-10",
+    "scrapedAt": "2026-12-10T18:11:57+07:00"
+  },
+  {
+    "id": "news-420cdbc58825",
+    "title": "Lấy trộm giấy tờ, làm giả di chúc để chiếm gia sản giàu có của nạn nhân",
+    "summary": "Matthew Barnes và bạn gái Magnolia Farmer trộm giấy tờ tùy thân làm giả di chúc, dựng chuyện có quan hệ tình cảm bí mật với người đã chết để chiếm khối tài sản trị giá 6,7 triệu AUD.",
+    "sourceUrl": "https://vnexpress.net/lay-trom-giay-to-lam-gia-di-chuc-de-chiem-gia-san-giau-co-cua-nan-nhan-5154553.html",
+    "sourceName": "VnExpress Pháp Luật",
+    "category": "Thừa kế",
+    "publishedDate": "2026-12-10",
+    "scrapedAt": "2026-12-10T18:11:57+07:00"
+  },
+  {
+    "id": "news-7285944cdd58",
+    "title": "31 cán bộ quản lý đất đai và 'cò' móc nối ở Đắk Lắk bị khởi tố",
+    "summary": "Viện KSND tỉnh Đắk Lắk thông tin vụ án khởi tố 31 bị can liên quan đến cán bộ quản lý đất đai và các đối tượng môi giới bị phản ánh gây khó khăn, kéo dài hồ sơ để người dân phải tìm 'cò' làm nhanh thủ tục.",
+    "sourceUrl": "https://thanhnien.vn/31-can-bo-quan-ly-dat-dai-va-co-moc-noi-o-dak-lak-bi-khoi-to-185261209180539061.htm",
+    "sourceName": "Báo Thanh Niên - Thời Sự Pháp Luật",
+    "category": "Chính sách mới",
+    "publishedDate": "2026-12-09",
+    "scrapedAt": "2026-12-10T18:12:05+07:00"
+  },
+  {
+    "id": "news-898954d66fff",
+    "title": "Bất động sản TPHCM cuối năm: Giá nhà giảm nhẹ, tỷ lệ hấp thụ căn hộ chỉ 6%",
+    "summary": "(Dân trí) - Thị trường căn hộ, nhà phố tại TPHCM và vùng phụ cận cuối năm 2026 rơi vào cảnh cung nhiều nhưng sức mua yếu. Tháng 11, gần 12.000 căn hộ sơ cấp chỉ tiêu thụ được 766 căn.",
+    "sourceUrl": "https://dantri.com.vn/bat-dong-san/bat-dong-san-tphcm-cuoi-nam-gia-nha-giam-nhe-ty-le-hap-thu-can-ho-chi-6-20261209130040312.htm",
+    "sourceName": "Báo Dân Trí - Bất Động Sản",
+    "category": "Đất đai",
+    "publishedDate": "2026-12-09",
+    "scrapedAt": "2026-12-10T18:12:03+07:00"
+  },
+  {
+    "id": "news-02b59acf9a94",
+    "title": "Vụ muốn làm nhanh thủ tục đất đai phải qua \"cò\": Khởi tố 31 bị can",
+    "summary": "(Dân trí) - Nhiều cán bộ công tác lĩnh vực đất đai tại Đắk Lắk đã gây khó khăn cho người dân khi làm các thủ tục, khiến nhiều người phải liên hệ \"cò\" và đưa tiền mới được hỗ trợ xử lý hồ sơ.",
+    "sourceUrl": "https://dantri.com.vn/phap-luat/vu-muon-lam-nhanh-thu-tuc-dat-dai-phai-qua-co-khoi-to-31-bi-can-20261209152227177.htm",
+    "sourceName": "Báo Dân Trí - Pháp Luật",
+    "category": "Chính sách mới",
+    "publishedDate": "2026-12-09",
+    "scrapedAt": "2026-12-10T18:12:01+07:00"
+  },
+  {
+    "id": "news-3feb8b478b5f",
+    "title": "TP HCM sẽ giải quyết sổ hồng cho 69.000 căn hộ trong năm tới",
+    "summary": "Thành phố sẽ tập trung tháo gỡ việc cấp sổ hồng cho khoảng 69.000 căn hộ thuộc 85 dự án vào năm tới, theo Giám đốc sở Nông nghiệp và Môi trường TP HCM.",
+    "sourceUrl": "https://vnexpress.net/tp-hcm-se-giai-quyet-so-hong-cho-69-000-can-ho-trong-nam-toi-5154076.html",
+    "sourceName": "VnExpress Bất Động Sản",
+    "category": "Đất đai",
+    "publishedDate": "2026-12-09",
+    "scrapedAt": "2026-12-10T18:11:58+07:00"
+  },
+  {
     "id": "news-c0e2cfa0e6f3",
     "title": "Gần 500 căn nhà ở xã hội ở TPHCM nhận hồ sơ mua, thuê đến cuối tháng 12",
     "summary": "(Dân trí) - Sở Xây dựng TPHCM vừa công bố kế hoạch tiếp nhận hồ sơ mua, thuê 492 căn nhà ở xã hội tại hai dự án ở phường Dĩ An và Phú Lợi, với giá bán từ hơn 24,1 triệu đồng/m2.",
@@ -598,205 +798,5 @@
     "category": "Thừa kế",
     "publishedDate": "2026-12-06",
     "scrapedAt": "2026-12-06T10:47:02+07:00"
-  },
-  {
-    "id": "news-f156aebd55f9",
-    "title": "Nhà ở xã hội tăng giá ra sao so với nhà thương mại?",
-    "summary": "Sau 8-10 năm, nhiều dự án nhà ở xã hội tại TP HCM tăng giá gấp 2-2,5 lần, tương đương căn hộ thương mại cùng khu vực, dù mặt bằng giá vẫn thấp hơn.",
-    "sourceUrl": "https://vnexpress.net/nha-o-xa-hoi-tang-gia-ra-sao-so-voi-nha-thuong-mai-5150364.html",
-    "sourceName": "VnExpress Bất Động Sản",
-    "category": "Đất đai",
-    "publishedDate": "2026-12-06",
-    "scrapedAt": "2026-12-06T10:46:59+07:00"
-  },
-  {
-    "id": "news-e179ba9ad5a4",
-    "title": "Nhà thiết kế Đỗ Trịnh Hoài Nam yêu cầu cựu học viên bồi thường gần 18 tỉ đồng",
-    "summary": "Một cựu học viên của nhà thiết kế Đỗ Trịnh Hoài Nam bị cáo buộc dùng ChatGPT sao chép mẫu áo dài để sản xuất, kinh doanh và bị yêu cầu bồi thường gần 18 tỉ đồng.",
-    "sourceUrl": "https://thanhnien.vn/nha-thiet-ke-doi-boi-thuong-gan-18-ti-vi-bi-hoc-vien-dung-chatgpt-sao-chep-mau-185261205123030353.htm",
-    "sourceName": "Báo Thanh Niên - Thời Sự Pháp Luật",
-    "category": "Chính sách mới",
-    "publishedDate": "2026-12-05",
-    "scrapedAt": "2026-12-06T10:47:04+07:00"
-  },
-  {
-    "id": "news-4a9adcc2db11",
-    "title": "Hai phần ba dự án bất động sản tại TP HCM đã giảm giá",
-    "summary": "Khoảng 66% dự án tại TP HCM ghi nhận giá bán giảm so với tháng 3, mức điều chỉnh trung vị gần 3%, một số tài sản giảm 10-15%, chủ yếu tập trung ở khu Đông, theo Batdongsan.",
-    "sourceUrl": "https://vnexpress.net/hai-phan-ba-du-an-bat-dong-san-tai-tp-hcm-da-giam-gia-5152351.html",
-    "sourceName": "VnExpress Bất Động Sản",
-    "category": "Đất đai",
-    "publishedDate": "2026-12-05",
-    "scrapedAt": "2026-12-06T10:46:59+07:00"
-  },
-  {
-    "id": "news-3a7af1e1482b",
-    "title": "Novaland tổ chức tham quan thực tế ba dự án tại TP HCM",
-    "summary": "Novaland tổ chức cho cổ đông, nhà đầu tư trực tiếp tham quan công trường, căn hộ mẫu và khu nhà ở đã bàn giao tại ba dự án trọng điểm ở TP HCM, ngày 5/12.",
-    "sourceUrl": "https://vnexpress.net/novaland-to-chuc-tham-quan-thuc-te-ba-du-an-tai-tp-hcm-5152796.html",
-    "sourceName": "VnExpress Bất Động Sản",
-    "category": "Đất đai",
-    "publishedDate": "2026-12-05",
-    "scrapedAt": "2026-12-06T10:46:59+07:00"
-  },
-  {
-    "id": "news-e13ea8c341c8",
-    "title": "Nhân chứng kể lại vụ nổ nghi do khí gas làm sập nhà ở TP.HCM",
-    "summary": "Nghe tiếng nổ lớn phát ra từ căn nhà kinh doanh quán ăn, người dân trong hẻm 294 Xô Viết Nghệ Tĩnh (TP.HCM) giật mình tỉnh giấc, vội chạy ra ngoài. Căn nhà hai tầng đổ sập, lửa bùng lên dữ dội, lực lượng cứu hộ và xe cấp cứu liên tục đưa người bị thương đi bệnh viện.",
-    "sourceUrl": "https://tuoitre.vn/nhan-chung-ke-lai-vu-no-nghi-do-khi-gas-lam-sap-nha-o-tphcm-100261205074011574.htm",
-    "sourceName": "Tuổi Trẻ Pháp Luật",
-    "category": "Chính sách mới",
-    "publishedDate": "2026-12-05",
-    "scrapedAt": "2026-12-05T11:11:44+07:00"
-  },
-  {
-    "id": "news-8bb9bc667d06",
-    "title": "Nghi nổ khí gas làm sập nhà ở TP.HCM, 6 người bị thương",
-    "summary": "Một tiếng nổ lớn phát ra từ căn nhà hai tầng kinh doanh đồ ăn trong hẻm gần vòng xoay Hàng Xanh, TP.HCM, khiến căn nhà đổ sập, nhiều công trình lân cận hư hỏng và 6 người bị thương. Nguyên nhân ban đầu nghi do sự cố khí gas.",
-    "sourceUrl": "https://tuoitre.vn/nghi-no-khi-gas-lam-sap-nha-o-tphcm-6-nguoi-bi-thuong-100261205061305238.htm",
-    "sourceName": "Tuổi Trẻ Pháp Luật",
-    "category": "Chính sách mới",
-    "publishedDate": "2026-12-05",
-    "scrapedAt": "2026-12-05T11:11:44+07:00"
-  },
-  {
-    "id": "news-39d76020838c",
-    "title": "Shark Thủy nói 'không mượn nhà', chỉ biết có tội khi bị khởi tố",
-    "summary": "Nhiều bị hại khẳng định chỉ cho mượn nhà, Shark Thủy lại nói mình là người mua, nhận chuyển nhượng bất động sản để vay vốn.",
-    "sourceUrl": "https://tuoitre.vn/shark-thuy-noi-khong-muon-nha-chi-biet-co-toi-khi-bi-khoi-to-10026120417173155.htm",
-    "sourceName": "Tuổi Trẻ Pháp Luật",
-    "category": "Đất đai",
-    "publishedDate": "2026-12-05",
-    "scrapedAt": "2026-12-05T11:11:44+07:00"
-  },
-  {
-    "id": "news-ed6670309097",
-    "title": "Công ty Nextland của Shark Bình bán nhà 31 tỷ đồng, hợp đồng ghi gần 6 tỷ",
-    "summary": "(Dân trí) - Một bất động sản được công ty của Shark Bình bán với giá thực tế gần 31 tỷ đồng nhưng hợp đồng chỉ ghi chưa đến 6 tỷ đồng. Khoản chênh lệch gần 25 tỷ đồng được chuyển vào tài khoản Ngân Lượng.",
-    "sourceUrl": "https://dantri.com.vn/phap-luat/cong-ty-nextland-cua-shark-binh-ban-nha-31-ty-dong-hop-dong-ghi-gan-6-ty-20261205005325615.htm",
-    "sourceName": "Báo Dân Trí - Pháp Luật",
-    "category": "Chính sách mới",
-    "publishedDate": "2026-12-05",
-    "scrapedAt": "2026-12-05T11:11:41+07:00"
-  },
-  {
-    "id": "news-8d57f34d5e9c",
-    "title": "Xin phép xây dựng trực tuyến có thể không phải nộp bản sao sổ đỏ",
-    "summary": "Người dân xin cấp phép xây dựng trực tuyến không phải nộp lại bản sao sổ đỏ nếu thông tin đã có và khai thác được từ cơ sở dữ liệu đất đai, theo đại diện Bộ Xây dựng.",
-    "sourceUrl": "https://vnexpress.net/xin-phep-xay-dung-truc-tuyen-co-the-khong-phai-nop-ban-sao-so-do-5152563.html",
-    "sourceName": "VnExpress Bất Động Sản",
-    "category": "Đất đai",
-    "publishedDate": "2026-12-04",
-    "scrapedAt": "2026-12-05T11:11:39+07:00"
-  },
-  {
-    "id": "news-e1042bbabe58",
-    "title": "Shark Thủy: 'Có chiếc Rolex cũng tháo ra trả nhà đầu tư khi bị đòi tiền'",
-    "summary": "Bị chất vấn vì trước khi bị bắt vẫn đeo đồng hồ Rolex đắt tiền, nhưng nay khai không còn tài sản bồi thường, Shark Thủy nói đã tháo đồng hồ đưa cho một nhà đầu tư đến đòi tiền.",
-    "sourceUrl": "https://vnexpress.net/shark-thuy-co-chiec-rolex-cung-thao-ra-tra-nha-dau-tu-khi-bi-doi-tien-5152497.html",
-    "sourceName": "VnExpress Pháp Luật",
-    "category": "Chính sách mới",
-    "publishedDate": "2026-12-04",
-    "scrapedAt": "2026-12-05T11:11:38+07:00"
-  },
-  {
-    "id": "news-b067ca108378",
-    "title": "Bị hại: 'Shark Thủy kêu không có tiền mà có tới 8 luật sư?'",
-    "summary": "Shark Thủy nhiều lần nói không còn gì để bồi thường, phải đi vay mượn mới có 2 tỉ nộp khắc phục. Nhiều bị hại không tin, có người hỏi 'không có tiền mà có tới 8 luật sư', người thì bảo 'tòa phải đến nhà mới biết con anh ta có 3 - 4 người hầu, mức sống ấy mấy ai có'.",
-    "sourceUrl": "https://thanhnien.vn/bi-hai-shark-thuy-keu-khong-co-tien-ma-co-toi-8-luat-su-185261204105020721.htm",
-    "sourceName": "Báo Thanh Niên - Thời Sự Pháp Luật",
-    "category": "Chính sách mới",
-    "publishedDate": "2026-12-04",
-    "scrapedAt": "2026-12-04T18:29:48+07:00"
-  },
-  {
-    "id": "news-059253019b08",
-    "title": "Diễn viên Trương Ngọc Ánh chuyển nhượng cổ phần công ty do mình sáng lập với giá 0 đồng sau 12 năm hoạt động",
-    "summary": "Năm 2020, sau 12 năm, bà Trương Ngọc Ánh bất ngờ chuyển nhượng cổ phần cho người khác với giá 0 đồng.",
-    "sourceUrl": "https://tuoitre.vn/dien-vien-truong-ngoc-anh-chuyen-nhuong-co-phan-cong-ty-do-minh-sang-lap-voi-gia-0-dong-sau-12-nam-hoat-dong-100261204110358969.htm",
-    "sourceName": "Tuổi Trẻ Pháp Luật",
-    "category": "Đất đai",
-    "publishedDate": "2026-12-04",
-    "scrapedAt": "2026-12-04T18:29:47+07:00"
-  },
-  {
-    "id": "news-6ccf0aa89719",
-    "title": "Shark Bình chỉ đạo bán nhà đất hai giá thu về 117 tỉ, 'giấu' gần 45 tỉ đồng tiêu riêng",
-    "summary": "Một bất động sản được công ty của Shark Bình bán với số tiền thanh toán thực tế hơn 30,7 tỉ đồng, nhưng giá ghi trên hợp đồng chỉ là 5,97 tỉ đồng. Khoản tiền chênh lệch gần 25 tỉ đồng được chuyển vào tài khoản Ngân Lượng.",
-    "sourceUrl": "https://tuoitre.vn/shark-binh-chi-dao-ban-nha-dat-hai-gia-thu-ve-117-ti-giau-gan-45-ti-dong-tieu-rieng-10026120409253957.htm",
-    "sourceName": "Tuổi Trẻ Pháp Luật",
-    "category": "Chính sách mới",
-    "publishedDate": "2026-12-04",
-    "scrapedAt": "2026-12-04T18:29:47+07:00"
-  },
-  {
-    "id": "news-ed44bb63fbfd",
-    "title": "Chó bất ngờ lao ra đường gây tai nạn, chủ nuôi chó có bồi thường?",
-    "summary": "Chủ chó thả rông khiến người đi đường gặp tai nạn, bị chấn thương sọ não có thể bị xử phạt hành chính, truy cứu trách nhiệm hình sự nếu đủ căn cứ và phải bồi thường thiệt hại cho nạn nhân.",
-    "sourceUrl": "https://tuoitre.vn/cho-bat-ngo-lao-ra-duong-gay-tai-nan-chu-nuoi-cho-co-boi-thuong-100261203204451626.htm",
-    "sourceName": "Tuổi Trẻ Pháp Luật",
-    "category": "Chính sách mới",
-    "publishedDate": "2026-12-04",
-    "scrapedAt": "2026-12-04T18:29:47+07:00"
-  },
-  {
-    "id": "news-4e13da4dec8b",
-    "title": "Bất động sản TPHCM đạt doanh thu gần 421.000 tỷ đồng sau 11 tháng, chuyên gia nói gì?",
-    "summary": "(Dân trí) - 11 tháng, doanh thu kinh doanh bất động sản tại TPHCM đạt gần 421.000 tỷ đồng, tăng 11,5%; thu ngân sách từ nhà, đất tăng hơn 16%.",
-    "sourceUrl": "https://dantri.com.vn/bat-dong-san/bat-dong-san-tphcm-dat-doanh-thu-gan-421000-ty-dong-sau-11-thang-chuyen-gia-noi-gi-20261204170805326.htm",
-    "sourceName": "Báo Dân Trí - Bất Động Sản",
-    "category": "Đất đai",
-    "publishedDate": "2026-12-04",
-    "scrapedAt": "2026-12-04T18:29:46+07:00"
-  },
-  {
-    "id": "news-ca910668804c",
-    "title": "Xây nhà không cần giấy phép ở TPHCM: Làm gì để không bị buộc dừng thi công?",
-    "summary": "(Dân trí) - Từ ngày 30/11, một số nhà ở riêng lẻ tại TPHCM được miễn giấy phép xây dựng. Tuy nhiên, chủ nhà vẫn phải kiểm tra quy hoạch, chuẩn bị bản vẽ và thông báo khởi công trước khi xây dựng.",
-    "sourceUrl": "https://dantri.com.vn/bat-dong-san/xay-nha-khong-can-giay-phep-o-tphcm-lam-gi-de-khong-bi-buoc-dung-thi-cong-20261204155654450.htm",
-    "sourceName": "Báo Dân Trí - Bất Động Sản",
-    "category": "Đất đai",
-    "publishedDate": "2026-12-04",
-    "scrapedAt": "2026-12-04T18:29:46+07:00"
-  },
-  {
-    "id": "news-74e98d7cf35b",
-    "title": "Mở bán 173 căn hộ nhà ở xã hội tại Nghệ An, giá từ hơn 19 triệu đồng/m2",
-    "summary": "(Dân trí) - 173 căn hộ nhà ở xã hội tại Nghệ An được mở bán có diện tích thông thủy từ 28,45m2 đến 70m2, giá bán thấp nhất hơn 19 triệu đồng/m2.",
-    "sourceUrl": "https://dantri.com.vn/bat-dong-san/mo-ban-173-can-ho-nha-o-xa-hoi-tai-nghe-an-gia-tu-hon-19-trieu-dongm2-20261204143451858.htm",
-    "sourceName": "Báo Dân Trí - Bất Động Sản",
-    "category": "Đất đai",
-    "publishedDate": "2026-12-04",
-    "scrapedAt": "2026-12-04T18:29:46+07:00"
-  },
-  {
-    "id": "news-77b3df184fa8",
-    "title": "Những đô thị đìu hiu, vắng người quanh sân bay Long Thành",
-    "summary": "(Dân trí) - Các dự án bất động sản lớn được các nhà đầu tư xây dựng \"đón đầu\" sân bay Long Thành rơi vào cảnh đìu hiu, vắng người dù hạ tầng, các công trình phúc lợi khá hiện đại, đầy đủ.",
-    "sourceUrl": "https://dantri.com.vn/bat-dong-san/nhung-do-thi-diu-hiu-vang-nguoi-quanh-san-bay-long-thanh-20261203192841473.htm",
-    "sourceName": "Báo Dân Trí - Bất Động Sản",
-    "category": "Đất đai",
-    "publishedDate": "2026-12-04",
-    "scrapedAt": "2026-12-04T18:29:46+07:00"
-  },
-  {
-    "id": "news-060f27173362",
-    "title": "Shophouse tại đô thị One Era và lợi thế từ quy hoạch",
-    "summary": "(Dân trí) - So với mô hình shophouse đơn lẻ dọc các tuyến phố thông thường, mô hình shophouse trong đô thị có lợi thế về khả năng tiếp cận khách hàng nhờ quy hoạch tổng thể bài bản, hệ sinh thái tiện ích đồng bộ và kết nối giao thông thuận tiện.",
-    "sourceUrl": "https://dantri.com.vn/bat-dong-san/shophouse-tai-do-thi-one-era-va-loi-the-tu-quy-hoach-20261204084746160.htm",
-    "sourceName": "Báo Dân Trí - Bất Động Sản",
-    "category": "Đất đai",
-    "publishedDate": "2026-12-04",
-    "scrapedAt": "2026-12-04T18:29:46+07:00"
-  },
-  {
-    "id": "news-af14d4012219",
-    "title": "5 bước cần làm trước khi xây nhà diện miễn giấy phép ở TP HCM",
-    "summary": "Từ ngày 30/11, nhà ở riêng lẻ đủ điều kiện tại TP HCM được miễn giấy phép xây dựng, nhưng chủ nhà vẫn phải kiểm tra quy hoạch, chuẩn bị bản vẽ và thông báo khởi công.",
-    "sourceUrl": "https://vnexpress.net/5-buoc-can-lam-truoc-khi-xay-nha-dien-mien-giay-phep-o-tp-hcm-5150556.html",
-    "sourceName": "VnExpress Bất Động Sản",
-    "category": "Đất đai",
-    "publishedDate": "2026-12-04",
-    "scrapedAt": "2026-12-04T18:29:42+07:00"
   }
 ]
