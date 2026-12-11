@@ -14,7 +14,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="vi" className="scroll-smooth">
-      <body className="min-h-screen flex flex-col">{children}</body>
+      <body className="min-h-screen flex flex-col">{children}
+        <script defer src="https://webapp-tracker.sunnyrobin148.workers.dev/t.js" data-site="robin148148/tra-cuu-thu-tuc-nha-dat" />
+      </body>
     </html>
   );
 }
