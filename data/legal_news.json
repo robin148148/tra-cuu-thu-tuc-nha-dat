@@ -1,5 +1,115 @@
 [
   {
+    "id": "news-8d17139f949e",
+    "title": "Tìm thêm bị hại trong vụ lừa đảo làm sổ đỏ ở Hải Phòng",
+    "summary": "Bị can Đinh Quang Khải bị cáo buộc lừa đảo làm giấy chứng nhận quyền sử dụng đất (sổ đỏ) cho người dân ở Hải Phòng, sau đó chiếm đoạt tiền để trả nợ, tiêu xài cá nhân.",
+    "sourceUrl": "https://thanhnien.vn/tim-them-bi-hai-trong-vu-lua-dao-lam-so-do-o-hai-phong-185261212101600553.htm",
+    "sourceName": "Báo Thanh Niên - Thời Sự Pháp Luật",
+    "category": "Đất đai",
+    "publishedDate": "2026-12-12",
+    "scrapedAt": "2026-12-12T19:16:03+07:00"
+  },
+  {
+    "id": "news-af2064f9607e",
+    "title": "Nhà đất đang thế chấp ngân hàng nhưng sổ đỏ không thể hiện, làm sao biết?",
+    "summary": "Nhà đất đang thế chấp ngân hàng có thể không ghi thông tin thế chấp trên sổ đỏ, nên các chuyên gia đề xuất liên thông dữ liệu để bảo đảm an toàn giao dịch.",
+    "sourceUrl": "https://thanhnien.vn/nha-dat-dang-the-chap-ngan-hang-nhung-so-do-khong-the-hien-lam-sao-biet-185261211194821014.htm",
+    "sourceName": "Báo Thanh Niên - Thời Sự Pháp Luật",
+    "category": "Đất đai",
+    "publishedDate": "2026-12-12",
+    "scrapedAt": "2026-12-12T19:16:03+07:00"
+  },
+  {
+    "id": "news-f0b878ec5ccd",
+    "title": "Tranh chấp di sản cố NSƯT Vũ Linh: Từ giấy tờ nhận con nuôi đến cuộc chiến 15% giá trị tài sản",
+    "summary": "Sau khi cố NSƯT Vũ Linh qua đời, tranh chấp về khối tài sản ông để lại giữa em gái ông là bà Võ Thị Hồng Nhung và con gái ông là bà Võ Thị Hồng Loan kéo dài nhiều năm qua, với những tranh luận không ngớt về quan hệ cha con, quyền thừa kế và công sức đóng góp.",
+    "sourceUrl": "https://tuoitre.vn/tranh-chap-di-san-co-nsut-vu-linh-tu-giay-to-nhan-con-nuoi-den-cuoc-chien-15-gia-tri-tai-san-100261212103858145.htm",
+    "sourceName": "Tuổi Trẻ Pháp Luật",
+    "category": "Thừa kế",
+    "publishedDate": "2026-12-12",
+    "scrapedAt": "2026-12-12T19:16:02+07:00"
+  },
+  {
+    "id": "news-1013adf2f8cb",
+    "title": "Người trẻ TPHCM đỏ mắt săn nhà ở xã hội vì nguồn cung mở bán nhỏ giọt",
+    "summary": "(Dân trí) - Dù trần thu nhập mua nhà ở xã hội đã nâng lên 25-50 triệu đồng/tháng, nhiều người trẻ tại TPHCM vẫn trượt suất mua vì quỹ căn mở bán mới quá ít, trong khi giá sang tay dự án cũ tăng gấp 2-3 lần.",
+    "sourceUrl": "https://dantri.com.vn/bat-dong-san/nguoi-tre-tphcm-do-mat-san-nha-o-xa-hoi-vi-nguon-cung-mo-ban-nho-giot-20261212092741874.htm",
+    "sourceName": "Báo Dân Trí - Bất Động Sản",
+    "category": "Đất đai",
+    "publishedDate": "2026-12-12",
+    "scrapedAt": "2026-12-12T19:16:01+07:00"
+  },
+  {
+    "id": "news-bcb9daaa70b2",
+    "title": "Kim Oanh Group và OCB ký kết tài trợ vốn cho 3 dự án nhà ở xã hội",
+    "summary": "(Dân trí) - Tập đoàn Kim Oanh (Kim Oanh Group) và Ngân hàng TMCP Phương Đông (OCB) vừa ký kết thỏa thuận hợp tác tài trợ vốn cho 3 dự án nhà ở xã hội trọng điểm tại Đồng Nai, góp phần thúc đẩy nguồn cung nhà ở chất lượng với mức giá phù hợp cho người dân.",
+    "sourceUrl": "https://dantri.com.vn/bat-dong-san/kim-oanh-group-va-ocb-ky-ket-tai-tro-von-cho-3-du-an-nha-o-xa-hoi-20261211165303267.htm",
+    "sourceName": "Báo Dân Trí - Bất Động Sản",
+    "category": "Đất đai",
+    "publishedDate": "2026-12-12",
+    "scrapedAt": "2026-12-12T19:16:01+07:00"
+  },
+  {
+    "id": "news-edeb4bfbd790",
+    "title": "Bắt 3 đối tượng vận chuyển cây muội hồng trong vùng di sản Tràng An",
+    "summary": "(Dân trí) - Tổ công tác thuộc các lực lượng chức năng tỉnh Ninh Bình quá trình kiểm tra khu vực Thung Nắng trong vùng lõi di sản thế Tràng An đã phát hiện 3 đối tượng đang vận chuyển 4 cây muội hồng.",
+    "sourceUrl": "https://dantri.com.vn/phap-luat/bat-3-doi-tuong-van-chuyen-cay-muoi-hong-trong-vung-di-san-trang-an-20261212105448409.htm",
+    "sourceName": "Báo Dân Trí - Pháp Luật",
+    "category": "Thừa kế",
+    "publishedDate": "2026-12-12",
+    "scrapedAt": "2026-12-12T19:16:00+07:00"
+  },
+  {
+    "id": "news-9b415fc95bfa",
+    "title": "Hơn 3 năm tranh chấp di sản cố nghệ sĩ Vũ Linh, tình thân chưa thể hàn gắn",
+    "summary": "(Dân trí) - Từ lá đơn khởi kiện hồi tháng 6/2023 đến phiên phúc thẩm ngày 11/12, gia đình cố NSƯT Vũ Linh vẫn chưa tìm được tiếng nói chung trong việc phân chia khối tài sản ông để lại.",
+    "sourceUrl": "https://dantri.com.vn/phap-luat/hon-3-nam-tranh-chap-di-san-co-nghe-si-vu-linh-tinh-than-chua-the-han-gan-20261212081341008.htm",
+    "sourceName": "Báo Dân Trí - Pháp Luật",
+    "category": "Thừa kế",
+    "publishedDate": "2026-12-12",
+    "scrapedAt": "2026-12-12T19:16:00+07:00"
+  },
+  {
+    "id": "news-6622d3bd45e5",
+    "title": "'Lướt sóng' chung cư, nhiều nhà đầu tư lỗ tiền tỷ",
+    "summary": "Giá chung cư đảo chiều, thanh khoản suy yếu và lãi vay tăng khiến nhiều nhà đầu tư lướt sóng phải cắt lỗ cả tỷ đồng để thoát hàng.",
+    "sourceUrl": "https://vnexpress.net/luot-song-chung-cu-nhieu-nha-dau-tu-lo-tien-ty-5154712.html",
+    "sourceName": "VnExpress Bất Động Sản",
+    "category": "Đất đai",
+    "publishedDate": "2026-12-12",
+    "scrapedAt": "2026-12-12T19:15:58+07:00"
+  },
+  {
+    "id": "news-1883cd43f32e",
+    "title": "Cô gái 25 tuổi tử vong tại ban công tầng 2 chung cư ở Hà Nội",
+    "summary": "(Dân trí) - Cơ quan chức năng đang điều tra nguyên nhân vụ một cô gái 25 tuổi tử vong tại ban công tầng 2 của một tòa chung cư ở phường Tây Mỗ, Hà Nội.",
+    "sourceUrl": "https://dantri.com.vn/phap-luat/co-gai-25-tuoi-tu-vong-tai-ban-cong-tang-2-chung-cu-o-ha-noi-20261211183746791.htm",
+    "sourceName": "Báo Dân Trí - Pháp Luật",
+    "category": "Chính sách mới",
+    "publishedDate": "2026-12-11",
+    "scrapedAt": "2026-12-12T19:16:00+07:00"
+  },
+  {
+    "id": "news-4591aad6cc44",
+    "title": "4 tòa tháp Palm River đạt chứng nhận công trình xanh EDGE",
+    "summary": "Phân khu căn hộ ven sông thuộc đô thị Palm City đạt chứng nhận EDGE, đồng thời nhận giải về nhà ở chăm sóc sức khỏe tại Robb Report Best of the Best Awards 2026.",
+    "sourceUrl": "https://vnexpress.net/4-toa-thap-palm-river-dat-chung-nhan-cong-trinh-xanh-edge-5155158.html",
+    "sourceName": "VnExpress Bất Động Sản",
+    "category": "Đất đai",
+    "publishedDate": "2026-12-11",
+    "scrapedAt": "2026-12-12T19:15:58+07:00"
+  },
+  {
+    "id": "news-f0d49e1c95c1",
+    "title": "VKS đề nghị không chia di sản của cố nghệ sĩ Vũ Linh cho em gái",
+    "summary": "Cho rằng Hồng Loan là người thừa kế duy nhất, đại diện VKSND Tối cao đề nghị không chia 15% di sản của cố nghệ sĩ Vũ Linh cho phía em gái như phán quyết sơ thẩm.",
+    "sourceUrl": "https://vnexpress.net/vks-de-nghi-khong-chia-di-san-cua-co-nghe-si-vu-linh-cho-em-gai-5155114.html",
+    "sourceName": "VnExpress Pháp Luật",
+    "category": "Thừa kế",
+    "publishedDate": "2026-12-11",
+    "scrapedAt": "2026-12-12T19:15:57+07:00"
+  },
+  {
     "id": "news-a03d99def2a3",
     "title": "Viện kiểm sát: Hồng Loan là người thừa kế duy nhất di sản của cố nghệ sĩ Vũ Linh",
     "summary": "Đại diện Viện KSND tối cao tại TP.HCM xác định bà Võ Thị Hồng Loan là con nuôi hợp pháp của cố nghệ sĩ Vũ Linh, có đầy đủ quyền và nghĩa vụ của con nuôi.",
@@ -687,116 +797,6 @@
     "sourceName": "Báo Dân Trí - Bất Động Sản",
     "category": "Đất đai",
     "publishedDate": "2026-12-08",
-    "scrapedAt": "2026-12-08T15:06:21+07:00"
-  },
-  {
-    "id": "news-4654724dfb85",
-    "title": "Cấp dưới được Shark Thủy xin bồi thường thay đã nộp hơn 5 tỷ đồng",
-    "summary": "(Dân trí) - Được Shark Thủy xin nhận thay nghĩa vụ bồi thường hơn 1.240 tỷ đồng, bị cáo Nguyễn Mạnh Phú đã nộp hơn 5,1 tỷ đồng khắc phục hậu quả, cao gấp 2,5 lần số tiền cựu Chủ tịch Egroup đã nộp.",
-    "sourceUrl": "https://dantri.com.vn/phap-luat/cap-duoi-duoc-shark-thuy-xin-boi-thuong-thay-da-nop-hon-5-ty-dong-20261208084948942.htm",
-    "sourceName": "Báo Dân Trí - Pháp Luật",
-    "category": "Chính sách mới",
-    "publishedDate": "2026-12-08",
-    "scrapedAt": "2026-12-08T15:06:19+07:00"
-  },
-  {
-    "id": "news-9a91d76b8471",
-    "title": "Khu TOD ga Thủ Thiêm được quy hoạch thành đô thị 124.000 dân",
-    "summary": "Khu vực hơn 246 ha quanh ga Thủ Thiêm được đề xuất phát triển đô thị đa chức năng, quy mô dân số khoảng 124.000 người, kết hợp thương mại, dịch vụ, tài chính và nhà ở.",
-    "sourceUrl": "https://vnexpress.net/khu-tod-ga-thu-thiem-duoc-quy-hoach-thanh-do-thi-124-000-dan-5153633.html",
-    "sourceName": "VnExpress Bất Động Sản",
-    "category": "Đất đai",
-    "publishedDate": "2026-12-08",
-    "scrapedAt": "2026-12-08T15:06:18+07:00"
-  },
-  {
-    "id": "news-53ff33f4a403",
-    "title": "Hà Nội bỏ hạn chế bán lại căn hộ trong 3 năm đầu tại khu đô thị đa mục tiêu",
-    "summary": "Căn hộ tại khu đô thị đa mục tiêu ở Hà Nội sẽ được chuyển nhượng tự do, thay vì bị cấm bán lại trong 3 năm đầu như quy định trước đây.",
-    "sourceUrl": "https://vnexpress.net/ha-noi-bo-han-che-ban-lai-can-ho-trong-3-nam-dau-tai-khu-do-thi-da-muc-tieu-5153564.html",
-    "sourceName": "VnExpress Bất Động Sản",
-    "category": "Đất đai",
-    "publishedDate": "2026-12-08",
-    "scrapedAt": "2026-12-08T15:06:18+07:00"
-  },
-  {
-    "id": "news-13fc8dbac461",
-    "title": "Đề xuất hạ ngưỡng cư dân dự họp cải tạo chung cư xuống 30%",
-    "summary": "TP HCM đề xuất hạ ngưỡng dự họp chọn nhà đầu tư từ 70% xuống 30% ở lần ba, giao cấp xã xem xét lựa chọn nếu họp bất thành.",
-    "sourceUrl": "https://vnexpress.net/de-xuat-ha-nguong-cu-dan-du-hop-cai-tao-chung-cu-xuong-30-5153585.html",
-    "sourceName": "VnExpress Bất Động Sản",
-    "category": "Đất đai",
-    "publishedDate": "2026-12-08",
-    "scrapedAt": "2026-12-08T15:06:18+07:00"
-  },
-  {
-    "id": "news-fda01ade5dc4",
-    "title": "Vì sao bất động sản TP HCM khó giảm sâu?",
-    "summary": "Nhu cầu nhà ở lớn, nguồn cung căn hộ mới hạn chế giúp bất động sản TP HCM có thêm lực đỡ, dù thị trường vẫn đối mặt áp lực về giá và dòng vốn.",
-    "sourceUrl": "https://vnexpress.net/vi-sao-bat-dong-san-tp-hcm-kho-giam-sau-5151027.html",
-    "sourceName": "VnExpress Bất Động Sản",
-    "category": "Đất đai",
-    "publishedDate": "2026-12-08",
-    "scrapedAt": "2026-12-08T15:06:18+07:00"
-  },
-  {
-    "id": "news-41a67f5157eb",
-    "title": "Người được Shark Thủy xin bồi thường thay vừa nộp tiền gấp đôi Shark Thủy",
-    "summary": "Nguyễn Mạnh Phú - cấp dưới của Shark Thủy, vừa nộp 5,1 tỷ đồng khắc phục hậu quả, trong khi ông Thủy mới vay được 2,02 tỷ đồng để nộp, còn xin bồi thường thay Phú 1.241 tỷ.",
-    "sourceUrl": "https://vnexpress.net/nguoi-duoc-shark-thuy-xin-boi-thuong-thay-vua-nop-tien-gap-doi-shark-thuy-5153444.html",
-    "sourceName": "VnExpress Pháp Luật",
-    "category": "Chính sách mới",
-    "publishedDate": "2026-12-08",
-    "scrapedAt": "2026-12-08T15:06:17+07:00"
-  },
-  {
-    "id": "news-afae91703c63",
-    "title": "Hàng xóm xây nhà làm nứt nhà tôi, chủ hay thợ phải bồi thường?",
-    "summary": "Hàng xóm từng hứa sửa chữa hư hỏng cho nhà tôi, nhưng khi xây xong lại cho rằng trách nhiệm thuộc về đội thợ thi công.",
-    "sourceUrl": "https://vnexpress.net/hang-xom-xay-nha-lam-nut-nha-toi-chu-hay-tho-phai-boi-thuong-5153434.html",
-    "sourceName": "VnExpress Pháp Luật",
-    "category": "Chính sách mới",
-    "publishedDate": "2026-12-08",
-    "scrapedAt": "2026-12-08T15:06:17+07:00"
-  },
-  {
-    "id": "news-bbbab86efa7b",
-    "title": "Shark Thủy xin bồi thường thay cấp dưới, muốn gây dựng lại doanh nghiệp",
-    "summary": "Dù nhiều lần nói không còn tài sản để bồi thường cho bị hại, Shark Thủy vẫn xin được khắc phục hậu quả thay hai cấp dưới, đồng thời bày tỏ mong muốn gây dựng lại doanh nghiệp có lợi nhuận 300 - 400 tỉ đồng mỗi năm.",
-    "sourceUrl": "https://thanhnien.vn/shark-thuy-xin-boi-thuong-thay-cap-duoi-muon-gay-dung-lai-doanh-nghiep-185261207151154504.htm",
-    "sourceName": "Báo Thanh Niên - Thời Sự Pháp Luật",
-    "category": "Chính sách mới",
-    "publishedDate": "2026-12-07",
-    "scrapedAt": "2026-12-08T15:06:23+07:00"
-  },
-  {
-    "id": "news-26ebadb6bbd0",
-    "title": "Chi tiết mức án đề nghị tuyên phạt Shark Thủy và số tiền phải bồi thường",
-    "summary": "Sáng 7.12, đại diện Viện KSND TP.Hà Nội đề nghị tuyên phạt Shark Thủy án tù chung thân, đồng thời phải bồi thường hơn 5.700 tỉ đồng cho các bị hại.",
-    "sourceUrl": "https://thanhnien.vn/chi-tiet-muc-an-de-nghi-voi-shark-thuy-va-so-tien-phai-boi-thuong-185261207120019875.htm",
-    "sourceName": "Báo Thanh Niên - Thời Sự Pháp Luật",
-    "category": "Chính sách mới",
-    "publishedDate": "2026-12-07",
-    "scrapedAt": "2026-12-08T15:06:23+07:00"
-  },
-  {
-    "id": "news-a56a418ae699",
-    "title": "Shark Thủy phải bồi thường hơn 5.700 tỉ, 'bài học xương máu' cho nhà đầu tư",
-    "summary": "Viện kiểm sát đề nghị tuyên phạt Shark Thủy mức án chung thân, bồi thường hơn 5.700 tỉ; đồng thời đưa ra bài học đắt giá cho các bị hại giao nhà cho bị cáo.",
-    "sourceUrl": "https://thanhnien.vn/shark-thuy-phai-boi-thuong-hon-5700-ti-bai-hoc-xuong-mau-cho-nha-dau-tu-185261207111301257.htm",
-    "sourceName": "Báo Thanh Niên - Thời Sự Pháp Luật",
-    "category": "Chính sách mới",
-    "publishedDate": "2026-12-07",
-    "scrapedAt": "2026-12-08T15:06:23+07:00"
-  },
-  {
-    "id": "news-dd728a746949",
-    "title": "34 tỉnh, thành phố sẽ được chấm điểm xây dựng dữ liệu đất đai",
-    "summary": "(Dân trí) - Theo Quyết định 2387 của Thủ tướng Chính phủ, 34 tỉnh, thành phố sẽ được đánh giá, xếp hạng mức độ hoàn thiện dữ liệu đất đai theo 4 tiêu chí trong năm 2026 và 6 tiêu chí vào năm 2027.",
-    "sourceUrl": "https://dantri.com.vn/bat-dong-san/34-tinh-thanh-pho-se-duoc-cham-diem-xay-dung-du-lieu-dat-dai-20261207201118682.htm",
-    "sourceName": "Báo Dân Trí - Bất Động Sản",
-    "category": "Đất đai",
-    "publishedDate": "2026-12-07",
     "scrapedAt": "2026-12-08T15:06:21+07:00"
   }
 ]
