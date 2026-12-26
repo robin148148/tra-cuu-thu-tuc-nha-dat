@@ -1,5 +1,255 @@
 [
   {
+    "id": "news-2b03937274ec",
+    "title": "Vì sao tòa kiến nghị làm rõ hành vi của ca sĩ Khánh Phương?",
+    "summary": "Cùng với việc tuyên án chung thân bà chủ Bất động sản Nhật Nam, tòa kiến nghị làm rõ hành vi của chồng hiện tại là ca sĩ Khánh Phương và cả chồng cũ của bị cáo.",
+    "sourceUrl": "https://thanhnien.vn/vi-sao-toa-kien-nghi-lam-ro-hanh-vi-cua-ca-si-khanh-phuong-185261226083948264.htm",
+    "sourceName": "Báo Thanh Niên - Thời Sự Pháp Luật",
+    "category": "Chính sách mới",
+    "publishedDate": "2026-12-26",
+    "scrapedAt": "2026-12-26T09:51:41+07:00"
+  },
+  {
+    "id": "news-21fe9d9358d5",
+    "title": "Vụ chính quyền giao nhầm đất, dân bị hủy sổ đỏ: Ai phải bồi thường thiệt hại?",
+    "summary": "Một người dân mua đất hợp pháp và được UBND TP Nha Trang (tỉnh Khánh Hòa trước hợp nhất) cấp sổ đỏ, tuy nhiên, sau đó thanh tra phát hiện thửa đất thuộc quỹ đất công ích, nên sổ đỏ bị thu hồi, tiêu hủy.",
+    "sourceUrl": "https://tuoitre.vn/vu-chinh-quyen-giao-nham-dat-dan-bi-huy-so-do-ai-phai-boi-thuong-thiet-hai-100261224143552133.htm",
+    "sourceName": "Tuổi Trẻ Pháp Luật",
+    "category": "Đất đai",
+    "publishedDate": "2026-12-26",
+    "scrapedAt": "2026-12-26T09:51:40+07:00"
+  },
+  {
+    "id": "news-ff69e03665f6",
+    "title": "Người cha 75 tuổi thua kiện khi đòi lại nhà đã tặng cho con gái",
+    "summary": "Chiều 25-12, TAND TP.HCM đã xét xử và tuyên không chấp nhận yêu cầu của ông Đỗ Văn Ngọc (75 tuổi) về việc tuyên hợp đồng tặng cho nhà đất tại đường Ung Văn Khiêm, phường Thạnh Mỹ Tây, TP.HCM vô hiệu vì cho rằng bị lừa dối và con gái không thực hiện nghĩa vụ chăm sóc, phụng dưỡng cha.",
+    "sourceUrl": "https://tuoitre.vn/nguoi-cha-75-tuoi-thua-kien-khi-doi-lai-nha-da-tang-cho-con-gai-100261225193908589.htm",
+    "sourceName": "Tuổi Trẻ Pháp Luật",
+    "category": "Đất đai",
+    "publishedDate": "2026-12-26",
+    "scrapedAt": "2026-12-26T09:51:40+07:00"
+  },
+  {
+    "id": "news-f3157f25f088",
+    "title": "Thanh tra Chính phủ chuyển Bộ Công an hồ sơ 4 nhóm sai phạm tại dự án Sông Lô ở Khánh Hòa",
+    "summary": "Thanh tra Chính phủ phát hiện hàng loạt sai phạm tại dự án khu du lịch và giải trí Sông Lô, trong đó có việc lấn hơn 18,7ha đất có mặt nước ven biển, chuyển mục đích sử dụng đất không đúng quy định và cấp 1.851 giấy chứng nhận quyền sử dụng đất.",
+    "sourceUrl": "https://tuoitre.vn/thanh-tra-chinh-phu-chuyen-bo-cong-an-ho-so-4-nhom-sai-pham-tai-du-an-song-lo-o-khanh-hoa-100261225201723857.htm",
+    "sourceName": "Tuổi Trẻ Pháp Luật",
+    "category": "Đất đai",
+    "publishedDate": "2026-12-26",
+    "scrapedAt": "2026-12-26T09:51:40+07:00"
+  },
+  {
+    "id": "news-0f2abf1f6a57",
+    "title": "Bà chủ Nhật Nam phải bồi thường hơn 3.269 tỉ đồng, lấy tài sản nào trả cho bị hại?",
+    "summary": "Tòa án quyết định tiếp tục phong tỏa khối tài sản liên quan đến vụ án Nhật Nam, kể cả bất động sản từng được các bị cáo tặng cho nhà đầu tư, đồng thời kiến nghị truy vết dòng tiền để triệt để thu hồi tài sản cho các bị hại.",
+    "sourceUrl": "https://tuoitre.vn/ba-chu-nhat-nam-phai-boi-thuong-hon-3269-ti-dong-lay-tai-san-nao-tra-cho-bi-hai-100261225165331674.htm",
+    "sourceName": "Tuổi Trẻ Pháp Luật",
+    "category": "Tranh chấp",
+    "publishedDate": "2026-12-26",
+    "scrapedAt": "2026-12-26T09:51:40+07:00"
+  },
+  {
+    "id": "news-31bd7e10d15f",
+    "title": "Nữ 'đại gia' bất động sản Phạm Thị Hường chiếm đoạt 214 tỉ, bị đề nghị truy tố ba tội",
+    "summary": "Bà Phạm Thị Hường, cựu Chủ tịch HĐQT Công ty Phú Hồng Thịnh, bị Cơ quan Cảnh sát điều tra Bộ Công an đề nghị truy tố về ba tội danh với các cáo buộc liên quan đến sai phạm đất đai, che giấu hơn 2.224 tỉ đồng doanh thu.",
+    "sourceUrl": "https://tuoitre.vn/nu-dai-gia-bat-dong-san-pham-thi-huong-chiem-doat-214-ti-bi-de-nghi-truy-to-ba-toi-100261225102910849.htm",
+    "sourceName": "Tuổi Trẻ Pháp Luật",
+    "category": "Chính sách mới",
+    "publishedDate": "2026-12-26",
+    "scrapedAt": "2026-12-26T09:51:40+07:00"
+  },
+  {
+    "id": "news-4bbce30902a1",
+    "title": "Bẫy đầu tư - Kỳ 1: Những lời hứa trả lãi 'trên trời'",
+    "summary": "Từ vụ Shark Thủy đến bất động sản Nhật Nam, vấn đề đặt ra là làm sao để người dân phân biệt một thương vụ đầu tư tiềm ẩn rủi ro với một mô hình huy động vốn nhằm chiếm đoạt tài sản?",
+    "sourceUrl": "https://tuoitre.vn/bay-dau-tu-ky-1-nhung-loi-hua-tra-lai-tren-troi-100261225012133489.htm",
+    "sourceName": "Tuổi Trẻ Pháp Luật",
+    "category": "Chính sách mới",
+    "publishedDate": "2026-12-26",
+    "scrapedAt": "2026-12-26T09:51:40+07:00"
+  },
+  {
+    "id": "news-2f17832cb485",
+    "title": "Đề xuất va chạm xe nhẹ không báo công an: Bảo hiểm có chi trả khi không có biên bản?",
+    "summary": "Cục Cảnh sát giao thông (Bộ Công an) cho biết đang nghiên cứu sửa đổi, bổ sung Luật Trật tự, an toàn giao thông đường bộ, đơn vị sẽ đề xuất hướng giải quyết đối với những vụ va chạm, tai nạn giao thông nhẹ. Nhiều bạn đọc đặt vấn đề bồi thường từ bảo hiểm nếu không có biên bản từ công an.",
+    "sourceUrl": "https://tuoitre.vn/de-xuat-va-cham-xe-nhe-khong-bao-cong-an-bao-hiem-co-chi-tra-khi-khong-co-bien-ban-10026122415471765.htm",
+    "sourceName": "Tuổi Trẻ Pháp Luật",
+    "category": "Chính sách mới",
+    "publishedDate": "2026-12-26",
+    "scrapedAt": "2026-12-26T09:51:40+07:00"
+  },
+  {
+    "id": "news-fd7e3921778c",
+    "title": "Mua nhà đất TPHCM cuối năm: Coi chừng bẫy ăn theo quy hoạch, \"cắt lỗ ảo\"",
+    "summary": "(Dân trí) - Môi giới dùng bản đồ, video metro dựng bằng AI để thổi giá đất vùng ven, rao nhà giảm tiền tỷ để kéo khách rồi lái sang căn khác. Người mua dễ chôn vốn nếu không kiểm tra kỹ quy hoạch và giá giao dịch thực tế.",
+    "sourceUrl": "https://dantri.com.vn/bat-dong-san/mua-nha-dat-tphcm-cuoi-nam-coi-chung-bay-an-theo-quy-hoach-cat-lo-ao-20261225204515117.htm",
+    "sourceName": "Báo Dân Trí - Bất Động Sản",
+    "category": "Đất đai",
+    "publishedDate": "2026-12-26",
+    "scrapedAt": "2026-12-26T09:51:39+07:00"
+  },
+  {
+    "id": "news-4134c2c4340d",
+    "title": "Có 4 tỷ đồng, nên mua nhà cũ hay chung cư mới?",
+    "summary": "Mua nhà cũ cải tạo chưa chắc tiết kiệm chi phí so với chung cư bởi người mua cần tính đến rủi ro sửa chữa, phát sinh ngân sách cuối năm, theo chuyên gia.",
+    "sourceUrl": "https://vnexpress.net/co-4-ty-dong-nen-mua-nha-cu-hay-chung-cu-moi-5159925.html",
+    "sourceName": "VnExpress Bất Động Sản",
+    "category": "Đất đai",
+    "publishedDate": "2026-12-26",
+    "scrapedAt": "2026-12-26T09:51:36+07:00"
+  },
+  {
+    "id": "news-0b1e5aec5309",
+    "title": "Vụ Bất động sản Nhật Nam: Phải bồi thường 4.754 tỉ, mới nộp gần 0,5%",
+    "summary": "Tòa tuyên 5 án tù chung thân trong vụ Bất động sản Nhật Nam, buộc các bị cáo liên đới bồi thường hơn 4.754 tỉ đồng, nhưng đến nay mới nộp được gần 0,5%.",
+    "sourceUrl": "https://thanhnien.vn/vu-bat-dong-san-nhat-nam-phai-boi-thuong-4754-ti-moi-nop-gan-05-185261225171803952.htm",
+    "sourceName": "Báo Thanh Niên - Thời Sự Pháp Luật",
+    "category": "Chính sách mới",
+    "publishedDate": "2026-12-25",
+    "scrapedAt": "2026-12-26T09:51:41+07:00"
+  },
+  {
+    "id": "news-24ec65d9b91d",
+    "title": "Bà chủ Nhật Nam bị chung thân, kiến nghị làm rõ vai trò ca sĩ Khánh Phương",
+    "summary": "Cùng với việc tuyên 5 án tù chung thân, TAND TP.Hà Nội kiến nghị tiếp tục điều tra, làm rõ vai trò của nhiều cá nhân liên quan vụ án Bất động sản Nhật Nam, trong đó có ca sĩ Khánh Phương.",
+    "sourceUrl": "https://thanhnien.vn/ba-chu-nhat-nam-bi-chung-than-kien-nghi-lam-ro-vai-tro-ca-si-khanh-phuong-185261225154711025.htm",
+    "sourceName": "Báo Thanh Niên - Thời Sự Pháp Luật",
+    "category": "Chính sách mới",
+    "publishedDate": "2026-12-25",
+    "scrapedAt": "2026-12-26T09:51:41+07:00"
+  },
+  {
+    "id": "news-f5b088199928",
+    "title": "Cấp dưới khai cựu bí thư Trần Văn Nam ép tiến độ, 'dọn đường' cho doanh nghiệp",
+    "summary": "Cựu Phó chủ tịch UBND tỉnh Bình Dương cũ Trần Thanh Liêm khai rằng cựu Bí thư Tỉnh ủy Trần Văn Nam thường xuyên chỉ đạo sát sao, ép tiến độ di dời các xí nghiệp, công ty để các doanh nghiệp làm nhà ở thương mại.",
+    "sourceUrl": "https://thanhnien.vn/cap-duoi-khai-cuu-bi-thu-tran-van-nam-ep-tien-do-don-duong-cho-doanh-nghiep-185261225131815012.htm",
+    "sourceName": "Báo Thanh Niên - Thời Sự Pháp Luật",
+    "category": "Chính sách mới",
+    "publishedDate": "2026-12-25",
+    "scrapedAt": "2026-12-26T09:51:41+07:00"
+  },
+  {
+    "id": "news-8cba7b6f2d7f",
+    "title": "Chung cư chiếm gần 2/3 nguồn cung, nhà vừa túi tiền vẫn thiếu",
+    "summary": "(Dân trí) - Luật Nhà ở 2026 ưu tiên phát triển chung cư tại đô thị, nhưng nguồn cung mới vẫn chủ yếu là căn hộ cao cấp, khiến người thu nhập trung bình khó tìm nhà phù hợp túi tiền.",
+    "sourceUrl": "https://dantri.com.vn/bat-dong-san/chung-cu-chiem-gan-23-nguon-cung-nha-vua-tui-tien-van-thieu-20261225193044682.htm",
+    "sourceName": "Báo Dân Trí - Bất Động Sản",
+    "category": "Đất đai",
+    "publishedDate": "2026-12-25",
+    "scrapedAt": "2026-12-26T09:51:39+07:00"
+  },
+  {
+    "id": "news-9bc53098ccb7",
+    "title": "TPHCM gỡ vướng 389 dự án, mở đường xét sổ hồng cho hơn 244.700 căn nhà",
+    "summary": "(Dân trí) - Tổ Công tác 1645 đã gỡ vướng tại 389/422 dự án nhà ở thương mại, tạo cơ sở xem xét cấp sổ hồng cho hơn 244.700 căn nhà tại TPHCM.",
+    "sourceUrl": "https://dantri.com.vn/bat-dong-san/tphcm-go-vuong-389-du-an-mo-duong-xet-so-hong-cho-hon-244700-can-nha-20261225173716157.htm",
+    "sourceName": "Báo Dân Trí - Bất Động Sản",
+    "category": "Đất đai",
+    "publishedDate": "2026-12-25",
+    "scrapedAt": "2026-12-26T09:51:39+07:00"
+  },
+  {
+    "id": "news-0dabf2aed7fe",
+    "title": "Lãi suất cao, người mua bất động sản năm 2027 cần lưu ý gì?",
+    "summary": "(Dân trí) - Lãi suất vay neo cao là rào cản cho khả năng phục hồi của thị trường bất động sản nửa đầu năm 2027. Nhà đầu tư còn cần lưu ý pháp lý, tính thanh khoản, dư địa tăng giá khi quyết định “xuống tiền”.",
+    "sourceUrl": "https://dantri.com.vn/bat-dong-san/lai-suat-cao-nguoi-mua-bat-dong-san-nam-2027-can-luu-y-gi-20261225133722701.htm",
+    "sourceName": "Báo Dân Trí - Bất Động Sản",
+    "category": "Đất đai",
+    "publishedDate": "2026-12-25",
+    "scrapedAt": "2026-12-26T09:51:39+07:00"
+  },
+  {
+    "id": "news-576bdd382a8c",
+    "title": "Loạt dự án nhà ở xã hội giá từ 30 triệu đồng/m2 tại Hà Nội",
+    "summary": "(Dân trí) - Nhiều dự án nhà ở xã hội tại Hà Nội đã công bố giá bán từ khoảng 30 triệu đồng/m2, thậm chí vượt 36 triệu đồng. Một số nơi đang nhận hồ sơ, số khác dự kiến mở bán trong năm 2027.",
+    "sourceUrl": "https://dantri.com.vn/bat-dong-san/loat-du-an-nha-o-xa-hoi-gia-tu-30-trieu-dongm2-tai-ha-noi-20261225113036263.htm",
+    "sourceName": "Báo Dân Trí - Bất Động Sản",
+    "category": "Đất đai",
+    "publishedDate": "2026-12-25",
+    "scrapedAt": "2026-12-26T09:51:39+07:00"
+  },
+  {
+    "id": "news-ab2da2c1c229",
+    "title": "Nữ Chủ tịch Bất động sản Nhật Nam lĩnh án tù chung thân",
+    "summary": "(Dân trí) - Trong vụ án có 13.980 bị hại, TAND TP Hà Nội xét xử Vũ Thị Thúy, Chủ tịch Công ty Bất động sản Nhật Nam, về 2 tội Lừa đảo chiếm đoạt tài sản và Rửa tiền.",
+    "sourceUrl": "https://dantri.com.vn/phap-luat/nu-chu-tich-bat-dong-san-nhat-nam-linh-an-tu-chung-than-20261225133314659.htm",
+    "sourceName": "Báo Dân Trí - Pháp Luật",
+    "category": "Chính sách mới",
+    "publishedDate": "2026-12-25",
+    "scrapedAt": "2026-12-26T09:51:38+07:00"
+  },
+  {
+    "id": "news-4da282f3e1b8",
+    "title": "Công an Hà Nội tìm bị hại vụ lừa mua nhà ở xã hội “suất ngoại giao”",
+    "summary": "(Dân trí) - Theo công an, Tuấn và Dũng đưa ra thông tin về các “suất ngoại giao”, “suất nội bộ” tại hàng loạt dự án nhà ở xã hội ở Hà Nội để lừa đảo, chiếm đoạt tiền của người dân.",
+    "sourceUrl": "https://dantri.com.vn/phap-luat/cong-an-ha-noi-tim-bi-hai-vu-lua-mua-nha-o-xa-hoi-suat-ngoai-giao-20261225141059323.htm",
+    "sourceName": "Báo Dân Trí - Pháp Luật",
+    "category": "Chính sách mới",
+    "publishedDate": "2026-12-25",
+    "scrapedAt": "2026-12-26T09:51:38+07:00"
+  },
+  {
+    "id": "news-b4c4fadd1758",
+    "title": "Loạt cựu lãnh đạo Bình Dương nhận tiền của bà chủ Phú Hồng Thịnh",
+    "summary": "(Dân trí) - Phạm Thị Hường bị cáo buộc đưa hàng tỷ đồng và ngoại tệ cho cựu Bí thư, Chủ tịch UBND tỉnh cùng nhiều lãnh đạo sở, ngành để được tạo điều kiện triển khai các dự án bất động sản.",
+    "sourceUrl": "https://dantri.com.vn/phap-luat/loat-cuu-lanh-dao-binh-duong-nhan-tien-cua-ba-chu-phu-hong-thinh-20261225094011156.htm",
+    "sourceName": "Báo Dân Trí - Pháp Luật",
+    "category": "Chính sách mới",
+    "publishedDate": "2026-12-25",
+    "scrapedAt": "2026-12-26T09:51:38+07:00"
+  },
+  {
+    "id": "news-9f179dd059eb",
+    "title": "\"Bà trùm\" bất động sản Bình Dương bị cáo buộc chiếm đoạt 214 tỷ đồng từ đối tác",
+    "summary": "(Dân trí) - Nhận 1.206 tỷ đồng của đối tác để đầu tư bất động sản, Phạm Thị Hường bị cáo buộc nâng khống giá trị đất, cổ phần và kê khai sai giao dịch nhằm chiếm đoạt 214 tỷ đồng.",
+    "sourceUrl": "https://dantri.com.vn/phap-luat/ba-trum-bat-dong-san-binh-duong-bi-cao-buoc-chiem-doat-214-ty-dong-tu-doi-tac-20261225110543368.htm",
+    "sourceName": "Báo Dân Trí - Pháp Luật",
+    "category": "Chính sách mới",
+    "publishedDate": "2026-12-25",
+    "scrapedAt": "2026-12-26T09:51:38+07:00"
+  },
+  {
+    "id": "news-eb1dcacaaffd",
+    "title": "Khu đô thị đa mục tiêu của Vinhomes dự kiến có 86 tòa chung cư",
+    "summary": "Vinhomes dự kiến phát triển 51 tòa chung cư thương mại và 35 tòa nhà ở xã hội tại khu đô thị đa mục tiêu phía nam Hà Nội.",
+    "sourceUrl": "https://vnexpress.net/khu-do-thi-da-muc-tieu-cua-vinhomes-du-kien-co-86-toa-chung-cu-5160040.html",
+    "sourceName": "VnExpress Bất Động Sản",
+    "category": "Đất đai",
+    "publishedDate": "2026-12-25",
+    "scrapedAt": "2026-12-26T09:51:36+07:00"
+  },
+  {
+    "id": "news-13ad25bf9f83",
+    "title": "Vinhomes khai trương trung tâm bán hàng hơn 21.000 m2 tại TP HCM",
+    "summary": "Vinhomes Sales Gallery trên đường 3 Tháng 2, TP HCM là trung tâm bán hàng lớn nhất khu vực phía Nam của doanh nghiệp, tích hợp không gian trưng bày, tư vấn và giao dịch bất động sản.",
+    "sourceUrl": "https://vnexpress.net/vinhomes-khai-truong-trung-tam-ban-hang-hon-21-000-m2-tai-tp-hcm-5160067.html",
+    "sourceName": "VnExpress Bất Động Sản",
+    "category": "Đất đai",
+    "publishedDate": "2026-12-25",
+    "scrapedAt": "2026-12-26T09:51:36+07:00"
+  },
+  {
+    "id": "news-57d3c691e193",
+    "title": "Trầm cảm do bị sếp hôn ở tiệc Giáng sinh, nữ nhân viên đòi bồi thường",
+    "summary": "Bị sếp bất ngờ hôn môi tại tiệc Giáng sinh của công ty, Jacinta Bailey mắc chứng trầm cảm nặng và quyết định đưa vụ việc ra tòa.",
+    "sourceUrl": "https://vnexpress.net/tram-cam-do-bi-sep-hon-o-tiec-giang-sinh-nu-nhan-vien-doi-boi-thuong-5160149.html",
+    "sourceName": "VnExpress Pháp Luật",
+    "category": "Chính sách mới",
+    "publishedDate": "2026-12-25",
+    "scrapedAt": "2026-12-26T09:51:35+07:00"
+  },
+  {
+    "id": "news-30dd84a888ff",
+    "title": "Cựu Bí thư Bình Dương Trần Văn Nam bị cáo buộc 'ưu ái' doanh nghiệp thân quen",
+    "summary": "Ông Trần Văn Nam, cựu Bí thư Tỉnh ủy tỉnh Bình Dương, bị cáo buộc \"ưu ái\" cho doanh nghiệp bất động sản, hưởng lợi 418.000 USD và 2,3 tỷ đồng.",
+    "sourceUrl": "https://vnexpress.net/cuu-bi-thu-binh-duong-tran-van-nam-bi-cao-buoc-uu-ai-doanh-nghiep-than-quen-5160105.html",
+    "sourceName": "VnExpress Pháp Luật",
+    "category": "Chính sách mới",
+    "publishedDate": "2026-12-25",
+    "scrapedAt": "2026-12-26T09:51:35+07:00"
+  },
+  {
     "id": "news-9afe48df1501",
     "title": "Khởi tố phó trưởng phòng và chuyên viên Phòng Kinh tế đặc khu Côn Đảo về tội nhận hối lộ",
     "summary": "Công an TP.HCM khởi tố phó trưởng Phòng Kinh tế và một chuyên viên đặc khu Côn Đảo về hành vi nhận hối lộ để ưu tiên, đẩy nhanh tiến độ cấp giấy chứng nhận các thửa đất do người dân tự khai hoang, lấn chiếm.",
@@ -548,255 +798,5 @@
     "category": "Đất đai",
     "publishedDate": "2026-12-23",
     "scrapedAt": "2026-12-23T10:14:09+07:00"
-  },
-  {
-    "id": "news-07b1e96bec28",
-    "title": "Vì sao dòng tiền chưa 'bắt đáy' bất động sản?",
-    "summary": "Cho rằng đây là thời điểm phù hợp để bắt đáy bất động sản, nhiều người vẫn trì hoãn giao dịch vì chờ lãi suất thấp, pháp lý rõ ràng và giá tốt hơn.",
-    "sourceUrl": "https://vnexpress.net/vi-sao-dong-tien-chua-bat-day-bat-dong-san-5157448.html",
-    "sourceName": "VnExpress Bất Động Sản",
-    "category": "Đất đai",
-    "publishedDate": "2026-12-23",
-    "scrapedAt": "2026-12-23T10:14:08+07:00"
-  },
-  {
-    "id": "news-1ad80f50d8de",
-    "title": "Có 1,5 tỷ đồng, nên mua nhà TP HCM cuối năm hay chờ qua Tết?",
-    "summary": "Người mua nhà ở thực không nên quá kỳ vọng giá giảm sâu sau Tết, cần tính kỹ dòng tiền, khả năng trả nợ và giữ quỹ dự phòng, theo chuyên gia.",
-    "sourceUrl": "https://vnexpress.net/co-1-5-ty-dong-nen-mua-nha-tp-hcm-cuoi-nam-hay-cho-qua-tet-5158322.html",
-    "sourceName": "VnExpress Bất Động Sản",
-    "category": "Đất đai",
-    "publishedDate": "2026-12-23",
-    "scrapedAt": "2026-12-23T10:14:08+07:00"
-  },
-  {
-    "id": "news-f6309c634bf7",
-    "title": "Vụ người bị oan 40 năm không được bồi thường: Chánh án TAND Tối cao kháng nghị",
-    "summary": "Cho rằng việc tòa án đình chỉ vụ kiện đòi bồi thường, phục hồi danh dự của ông Trịnh Dân Cường là không đúng, Chánh án TAND Tối cao đề nghị hủy các quyết định để xét xử lại.",
-    "sourceUrl": "https://vnexpress.net/vu-nguoi-bi-oan-40-nam-khong-duoc-boi-thuong-chanh-an-tand-toi-cao-khang-nghi-5159025.html",
-    "sourceName": "VnExpress Pháp Luật",
-    "category": "Tranh chấp",
-    "publishedDate": "2026-12-22",
-    "scrapedAt": "2026-12-24T10:06:24+07:00"
-  },
-  {
-    "id": "news-55bdbc2b7659",
-    "title": "Thu nhập 55-60 triệu đồng/tháng, vợ chồng ở TPHCM vẫn có thể mua nhà ở xã hội",
-    "summary": "(Dân trí) - TPHCM chính thức nâng trần thu nhập mua nhà ở xã hội lên 55 triệu đồng/tháng với vợ chồng, 60 triệu nếu có từ 3 người phụ thuộc. Cửa an cư rộng mở, người dân mong thêm nguồn cung, vốn vay.",
-    "sourceUrl": "https://dantri.com.vn/bat-dong-san/thu-nhap-55-60-trieu-dongthang-vo-chong-o-tphcm-van-co-the-mua-nha-o-xa-hoi-20261222163658201.htm",
-    "sourceName": "Báo Dân Trí - Bất Động Sản",
-    "category": "Đất đai",
-    "publishedDate": "2026-12-22",
-    "scrapedAt": "2026-12-23T10:14:11+07:00"
-  },
-  {
-    "id": "news-f90ebef1ac5a",
-    "title": "Giá bồi thường đất khu rạch Ông Lớn ở TPHCM cao nhất gần 177 triệu đồng/m2",
-    "summary": "(Dân trí) - Giá bồi thường đất dự án chỉnh trang rạch Ông Lớn ở TPHCM có mức cao nhất gần 177 triệu đồng/m2, áp dụng với đất ở vị trí 1 trên đường Tạ Quang Bửu, đoạn từ Cảng phường 1 đến đường Dương Bá Trạc.",
-    "sourceUrl": "https://dantri.com.vn/bat-dong-san/gia-boi-thuong-dat-khu-rach-ong-lon-o-tphcm-cao-nhat-gan-177-trieu-dongm2-20261222114252183.htm",
-    "sourceName": "Báo Dân Trí - Bất Động Sản",
-    "category": "Đất đai",
-    "publishedDate": "2026-12-22",
-    "scrapedAt": "2026-12-23T10:14:11+07:00"
-  },
-  {
-    "id": "news-f1695c7ed225",
-    "title": "7 nhà đất liên quan bà Trương Mỹ Lan tiếp tục giảm hơn 65 tỷ đồng",
-    "summary": "(Dân trí) - Sau nhiều phiên đấu giá không thành, 7 bất động sản liên quan bà Trương Mỹ Lan được giảm từ 8% đến 9%, đưa tổng giá khởi điểm xuống còn khoảng 689,1 tỷ đồng.",
-    "sourceUrl": "https://dantri.com.vn/bat-dong-san/7-nha-dat-lien-quan-ba-truong-my-lan-tiep-tuc-giam-hon-65-ty-dong-20261222114443919.htm",
-    "sourceName": "Báo Dân Trí - Bất Động Sản",
-    "category": "Đất đai",
-    "publishedDate": "2026-12-22",
-    "scrapedAt": "2026-12-23T10:14:11+07:00"
-  },
-  {
-    "id": "news-9b5fc0caa2e2",
-    "title": "Giá chung cư vượt 100 triệu đồng/m2, dòng căn hộ studio trở lại thị trường",
-    "summary": "(Dân trí) - Khi 80% nguồn cung sơ cấp tại TPHCM vượt mốc 100 triệu đồng/m2, căn hộ studio trở thành lựa chọn nén diện tích để giữ tổng giá quanh ngưỡng 3 tỷ đồng.",
-    "sourceUrl": "https://dantri.com.vn/bat-dong-san/gia-chung-cu-vuot-100-trieu-dongm2-dong-can-ho-studio-tro-lai-thi-truong-20261222121245569.htm",
-    "sourceName": "Báo Dân Trí - Bất Động Sản",
-    "category": "Đất đai",
-    "publishedDate": "2026-12-22",
-    "scrapedAt": "2026-12-23T10:14:11+07:00"
-  },
-  {
-    "id": "news-6a8036b09bd6",
-    "title": "Kháng nghị vụ người đàn ông ở TPHCM bị oan 41 năm không được bồi thường",
-    "summary": "(Dân trí) - Hai cấp tòa trước đó đình chỉ vụ kiện vì cho rằng ông Trịnh Dân Cường thiếu văn bản căn cứ, song Chánh án TAND Tối cao khẳng định hồ sơ đủ cơ sở xem xét bồi thường và phục hồi danh dự.",
-    "sourceUrl": "https://dantri.com.vn/phap-luat/khang-nghi-vu-nguoi-dan-ong-o-tphcm-bi-oan-41-nam-khong-duoc-boi-thuong-20261222175313222.htm",
-    "sourceName": "Báo Dân Trí - Pháp Luật",
-    "category": "Chính sách mới",
-    "publishedDate": "2026-12-22",
-    "scrapedAt": "2026-12-23T10:14:09+07:00"
-  },
-  {
-    "id": "news-d15922a5014a",
-    "title": "Giá bồi thường đất rạch Ông Lớn cao nhất gần 177 triệu đồng mỗi m2",
-    "summary": "Giá đất ở dùng để tính bồi thường dự án chỉnh trang rạch Ông Lớn dao động 81,7-177 triệu đồng mỗi m2, tùy tuyến đường và vị trí thửa đất.",
-    "sourceUrl": "https://vnexpress.net/gia-boi-thuong-dat-rach-ong-lon-cao-nhat-gan-177-trieu-dong-moi-m2-5159019.html",
-    "sourceName": "VnExpress Bất Động Sản",
-    "category": "Đất đai",
-    "publishedDate": "2026-12-22",
-    "scrapedAt": "2026-12-23T10:14:08+07:00"
-  },
-  {
-    "id": "news-3caa4c602e9e",
-    "title": "Chung cư dưới 3 tỷ đồng hút khách cuối năm",
-    "summary": "Hàng loạt dự án chung cư điều chỉnh giá giúp người mua có ngân sách dưới 3 tỷ đồng tìm thấy cơ hội ổn định chỗ ở, sau thời gian dài thị trường tăng nóng.",
-    "sourceUrl": "https://vnexpress.net/chung-cu-duoi-3-ty-dong-hut-khach-cuoi-nam-5158586.html",
-    "sourceName": "VnExpress Bất Động Sản",
-    "category": "Đất đai",
-    "publishedDate": "2026-12-22",
-    "scrapedAt": "2026-12-23T10:14:08+07:00"
-  },
-  {
-    "id": "news-f6191bdf58c7",
-    "title": "Nhà đầu tư bất động sản giảm kỳ vọng kiếm lời",
-    "summary": "Thay vì kỳ vọng kiếm lời 10-20% trong ngắn hạn, nhiều nhà đầu tư chấp nhận mức tăng giá thấp hơn, kéo dài thời gian nắm giữ và khai thác cho thuê để duy trì dòng tiền.",
-    "sourceUrl": "https://vnexpress.net/nha-dau-tu-bat-dong-san-giam-ky-vong-kiem-loi-5153627.html",
-    "sourceName": "VnExpress Bất Động Sản",
-    "category": "Đất đai",
-    "publishedDate": "2026-12-22",
-    "scrapedAt": "2026-12-23T10:14:08+07:00"
-  },
-  {
-    "id": "news-b3261d7fd970",
-    "title": "Vụ Alibaba: Bán đấu giá 5 thửa đất để bồi thường cho 4.500 bị hại",
-    "summary": "Năm thửa đất tại xã Châu Pha liên quan vụ án lừa đảo xảy ra tại Công ty cổ phần địa ốc Alibaba, sẽ được đưa ra đấu giá ngày 14.1.2027.",
-    "sourceUrl": "https://thanhnien.vn/vu-alibaba-ban-dau-gia-5-thua-dat-de-boi-thuong-cho-4500-bi-hai-185261221181730756.htm",
-    "sourceName": "Báo Thanh Niên - Thời Sự Pháp Luật",
-    "category": "Chính sách mới",
-    "publishedDate": "2026-12-22",
-    "scrapedAt": "2026-12-22T10:45:53+07:00"
-  },
-  {
-    "id": "news-f1505074d79c",
-    "title": "Vụ tranh chấp di sản của cố nghệ sĩ Vũ Linh: Đất nằm trong quy hoạch có được sang tên?",
-    "summary": "Sau phán quyết phúc thẩm vụ tranh chấp di sản của cố nghệ sĩ Vũ Linh, nhiều vấn đề phát sinh trong quá trình thi hành án được quan tâm, từ điều kiện sang tên đất nằm trong quy hoạch, xử lý nghĩa vụ thanh toán hơn 4 tỉ đồng.",
-    "sourceUrl": "https://tuoitre.vn/vu-tranh-chap-di-san-cua-co-nghe-si-vu-linh-dat-nam-trong-quy-hoach-co-duoc-sang-ten-100261221215611683.htm",
-    "sourceName": "Tuổi Trẻ Pháp Luật",
-    "category": "Thừa kế",
-    "publishedDate": "2026-12-22",
-    "scrapedAt": "2026-12-22T10:45:52+07:00"
-  },
-  {
-    "id": "news-aeb2ee5c4de9",
-    "title": "Thanh tra Chính phủ chỉ ra hơn 761 tỉ đồng nợ phải thu từ các quỹ nhà ở Hà Nội",
-    "summary": "Thanh tra Chính phủ phát hiện nhiều dấu hiệu vi phạm trong quản lý, khai thác các quỹ nhà ở Hà Nội, với hàng trăm tỉ đồng nợ quá hạn, chi tiền khi chưa được giao dự toán và chi khen thưởng, phúc lợi không đúng quy định.",
-    "sourceUrl": "https://tuoitre.vn/thanh-tra-chinh-phu-chi-ra-hon-761-ti-dong-no-phai-thu-tu-cac-quy-nha-o-ha-noi-100261221094024129.htm",
-    "sourceName": "Tuổi Trẻ Pháp Luật",
-    "category": "Chính sách mới",
-    "publishedDate": "2026-12-22",
-    "scrapedAt": "2026-12-22T10:45:52+07:00"
-  },
-  {
-    "id": "news-dc93d78a47ea",
-    "title": "Vợ qua đời, chồng sang tên ô tô thừa kế có phải đóng thuế thu nhập cá nhân?",
-    "summary": "Vợ qua đời để lại ô tô đứng tên mình, nay người chồng làm thủ tục sang tên thì được yêu cầu nộp thuế thu nhập cá nhân. Trường hợp nhận thừa kế xe từ vợ có phải đóng khoản thuế này không?",
-    "sourceUrl": "https://tuoitre.vn/vo-qua-doi-chong-sang-ten-o-to-thua-ke-co-phai-dong-thue-thu-nhap-ca-nhan-100261215100724096.htm",
-    "sourceName": "Tuổi Trẻ Pháp Luật",
-    "category": "Thừa kế",
-    "publishedDate": "2026-12-22",
-    "scrapedAt": "2026-12-22T10:45:52+07:00"
-  },
-  {
-    "id": "news-833beeb41210",
-    "title": "Chủ xe Mercedes bị cào xước yêu cầu bồi thường 470 triệu, tòa phúc thẩm tuyên 8,2 triệu đồng",
-    "summary": "Tòa phúc thẩm không chấp nhận kháng cáo xin chuyển sang phạt tiền của người phụ nữ cào xước xe Mercedes, đồng thời tăng mức bồi thường trực tiếp cho chủ xe từ hơn 671.000 đồng lên hơn 2 triệu đồng.",
-    "sourceUrl": "https://tuoitre.vn/chu-xe-mercedes-bi-cao-xuoc-yeu-cau-boi-thuong-470-trieu-toa-phuc-tham-tuyen-82-trieu-dong-100261221112150508.htm",
-    "sourceName": "Tuổi Trẻ Pháp Luật",
-    "category": "Chính sách mới",
-    "publishedDate": "2026-12-22",
-    "scrapedAt": "2026-12-22T10:45:52+07:00"
-  },
-  {
-    "id": "news-002be93021c0",
-    "title": "Nhà đầu tư bất động sản giảm kỳ vọng lợi nhuận về mức thực tế",
-    "summary": "Thay vì kỳ vọng kiếm lời 10-20% trong ngắn hạn, nhiều nhà đầu tư chấp nhận mức tăng giá thấp hơn, kéo dài thời gian nắm giữ và khai thác cho thuê để duy trì dòng tiền.",
-    "sourceUrl": "https://vnexpress.net/nha-dau-tu-bat-dong-san-giam-ky-vong-loi-nhuan-ve-muc-thuc-te-5153627.html",
-    "sourceName": "VnExpress Bất Động Sản",
-    "category": "Đất đai",
-    "publishedDate": "2026-12-22",
-    "scrapedAt": "2026-12-22T10:45:47+07:00"
-  },
-  {
-    "id": "news-0e94c6a362b4",
-    "title": "Đấu giá Phòng Công chứng số 1 TP.HCM với giá khởi điểm 3,4 tỉ đồng",
-    "summary": "Phòng Công chứng số 1, thành lập từ năm 1988, sẽ được đấu giá quyền nhận chuyển đổi thành văn phòng công chứng, với giá khởi điểm hơn 3,4 tỉ đồng.",
-    "sourceUrl": "https://thanhnien.vn/dau-gia-phong-cong-chung-so-1-tphcm-voi-gia-khoi-diem-34-ti-dong-185261221160349099.htm",
-    "sourceName": "Báo Thanh Niên - Thời Sự Pháp Luật",
-    "category": "Chính sách mới",
-    "publishedDate": "2026-12-21",
-    "scrapedAt": "2026-12-22T10:45:53+07:00"
-  },
-  {
-    "id": "news-7e08aa08a780",
-    "title": "Facebooker Hiền Nguyễn thua kiện, phải bồi thường cho Vingroup 10.000 USD",
-    "summary": "Tòa án bang California tại hạt Los Angeles (Mỹ) tuyên Vingroup và VinFast thắng kiện đối với toàn bộ nội dung khởi kiện Facebooker Hiền Nguyễn liên quan đến hành vi phỉ báng và cạnh tranh không lành mạnh.",
-    "sourceUrl": "https://thanhnien.vn/facebooker-hien-nguyen-thua-kien-phai-boi-thuong-cho-vingroup-10000-usd-18526122115360372.htm",
-    "sourceName": "Báo Thanh Niên - Thời Sự Pháp Luật",
-    "category": "Tranh chấp",
-    "publishedDate": "2026-12-21",
-    "scrapedAt": "2026-12-22T10:45:53+07:00"
-  },
-  {
-    "id": "news-3e58e7840627",
-    "title": "Chủ xe Mercedes bị cào xước chỉ được bồi thường thêm 1,3 triệu đồng",
-    "summary": "Chủ xe Mercedes bị cào xước kháng cáo đề nghị được bồi thường hơn 460 triệu đồng nhưng tòa phúc thẩm chỉ chấp nhận mức 8,2 triệu đồng, tăng hơn 1,3 triệu đồng so với phiên sơ thẩm.",
-    "sourceUrl": "https://thanhnien.vn/chu-xe-mercedes-bi-cao-xuoc-chi-duoc-boi-thuong-them-13-trieu-dong-185261221111732831.htm",
-    "sourceName": "Báo Thanh Niên - Thời Sự Pháp Luật",
-    "category": "Chính sách mới",
-    "publishedDate": "2026-12-21",
-    "scrapedAt": "2026-12-22T10:45:53+07:00"
-  },
-  {
-    "id": "news-0a43441589c3",
-    "title": "Hết thời lướt sóng, nhà đầu tư bất động sản rời đất nền, chuộng căn hộ",
-    "summary": "(Dân trí) - Không còn chạy theo cơn sốt đất nền vùng xa, nhà đầu tư nay thận trọng hơn trước khi \"xuống tiền\". Bốn tiêu chí then chốt đang dẫn dắt dòng vốn quay về phân khúc căn hộ có thanh khoản tốt.",
-    "sourceUrl": "https://dantri.com.vn/bat-dong-san/het-thoi-luot-song-nha-dau-tu-bat-dong-san-roi-dat-nen-chuong-can-ho-20261221211633026.htm",
-    "sourceName": "Báo Dân Trí - Bất Động Sản",
-    "category": "Đất đai",
-    "publishedDate": "2026-12-21",
-    "scrapedAt": "2026-12-22T10:45:51+07:00"
-  },
-  {
-    "id": "news-50634922096d",
-    "title": "Tin vui cho người chưa đủ tiền mua nhà ở",
-    "summary": "(Dân trí) - Từ ngày 1/7/2027, người gặp khó khăn về nhà ở có thể thuê nhà dài hạn từ Quỹ nhà ở do địa phương thành lập, với giá thuê được xác định theo nguyên tắc không vì mục tiêu lợi nhuận.",
-    "sourceUrl": "https://dantri.com.vn/bat-dong-san/tin-vui-cho-nguoi-chua-du-tien-mua-nha-o-20261221160646501.htm",
-    "sourceName": "Báo Dân Trí - Bất Động Sản",
-    "category": "Đất đai",
-    "publishedDate": "2026-12-21",
-    "scrapedAt": "2026-12-22T10:45:51+07:00"
-  },
-  {
-    "id": "news-66bdf952b02f",
-    "title": "Hoa hồng bị treo, môi giới địa ốc bỏ sàn ra công trường kiếm tiền tiêu Tết",
-    "summary": "(Dân trí) - Cận Tết 2027, nhiều công ty bất động sản không trả lương cứng, treo hoa hồng khiến môi giới nghỉ hàng loạt. Để mưu sinh, không ít người rời sàn giao dịch bất động sản, thậm chí ra công trường.",
-    "sourceUrl": "https://dantri.com.vn/bat-dong-san/hoa-hong-bi-treo-moi-gioi-dia-oc-bo-san-ra-cong-truong-kiem-tien-tieu-tet-20261221151249048.htm",
-    "sourceName": "Báo Dân Trí - Bất Động Sản",
-    "category": "Đất đai",
-    "publishedDate": "2026-12-21",
-    "scrapedAt": "2026-12-22T10:45:51+07:00"
-  },
-  {
-    "id": "news-9019f7333e05",
-    "title": "Giải đáp vướng mắc về nơi xác nhận thu nhập để mua nhà ở xã hội",
-    "summary": "(Dân trí) - Sở Xây dựng tỉnh Khánh Hòa đã giải đáp thắc mắc về nơi xác nhận thu nhập đối với trường hợp người đăng ký mua nhà ở xã hội có vợ hoặc chồng cư trú tại xã.",
-    "sourceUrl": "https://dantri.com.vn/bat-dong-san/giai-dap-vuong-mac-ve-noi-xac-nhan-thu-nhap-de-mua-nha-o-xa-hoi-20261221080639568.htm",
-    "sourceName": "Báo Dân Trí - Bất Động Sản",
-    "category": "Đất đai",
-    "publishedDate": "2026-12-21",
-    "scrapedAt": "2026-12-22T10:45:51+07:00"
-  },
-  {
-    "id": "news-fc40becbcfc8",
-    "title": "Giá chung cư Tokyo bị cắt giảm mạnh kỷ lục",
-    "summary": "(Dân trí) - Người bán căn hộ chung cư ở trung tâm Tokyo đang hạ giá chào bán mạnh chưa từng có, vượt cả mức giảm thời khủng hoảng tài chính Lehman (2008).",
-    "sourceUrl": "https://dantri.com.vn/bat-dong-san/gia-chung-cu-tokyo-bi-cat-giam-manh-ky-luc-20261221093743427.htm",
-    "sourceName": "Báo Dân Trí - Bất Động Sản",
-    "category": "Đất đai",
-    "publishedDate": "2026-12-21",
-    "scrapedAt": "2026-12-22T10:45:51+07:00"
   }
 ]
