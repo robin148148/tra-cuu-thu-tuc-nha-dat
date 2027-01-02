@@ -1,5 +1,45 @@
 [
   {
+    "id": "news-08bc150a1c9d",
+    "title": "Hà Nội muốn phát triển 18.000 căn nhà xã hội năm 2027",
+    "summary": "TP Hà Nội đặt mục tiêu phát triển 18.000 căn nhà ở xã hội trong năm 2027, tức cao hơn 4 lần số lượng hoàn thành của 2026.",
+    "sourceUrl": "https://vnexpress.net/ha-noi-muon-phat-trien-18-000-can-nha-xa-hoi-nam-2027-5162664.html",
+    "sourceName": "VnExpress Bất Động Sản",
+    "category": "Đất đai",
+    "publishedDate": "2027-01-02",
+    "scrapedAt": "2027-01-02T10:16:10+07:00"
+  },
+  {
+    "id": "news-26f70ebfd692",
+    "title": "Bị thu hồi đất, người dân được bồi thường bằng đất, nhà hay tiền?",
+    "summary": "(Dân trí) - Luật quy định ưu tiên bồi thường bằng đất cùng mục đích sử dụng. Trường hợp không có quỹ đất phù hợp, người dân có thể được bồi thường bằng loại đất khác, nhà ở hoặc tiền theo các điều kiện cụ thể.",
+    "sourceUrl": "https://dantri.com.vn/bat-dong-san/bi-thu-hoi-dat-nguoi-dan-duoc-boi-thuong-bang-dat-nha-hay-tien-20270101113044125.htm",
+    "sourceName": "Báo Dân Trí - Bất Động Sản",
+    "category": "Đất đai",
+    "publishedDate": "2027-01-01",
+    "scrapedAt": "2027-01-02T10:16:13+07:00"
+  },
+  {
+    "id": "news-e32000217f8d",
+    "title": "Bất động sản đón loạt chính sách mới: Miễn thuế đất, nới hệ số xây dựng",
+    "summary": "(Dân trí) - Từ ngày 1/1/2027, nhiều quy định về chính sách bất động sản mới được áp dụng, trong đó có mở rộng diện miễn thuế đất phi nông nghiệp, thay đổi hệ số sử dụng đất và đơn giản hóa thủ tục công chứng.",
+    "sourceUrl": "https://dantri.com.vn/bat-dong-san/bat-dong-san-don-loat-chinh-sach-moi-mien-thue-dat-noi-he-so-xay-dung-20270101125200795.htm",
+    "sourceName": "Báo Dân Trí - Bất Động Sản",
+    "category": "Thuế - Phí",
+    "publishedDate": "2027-01-01",
+    "scrapedAt": "2027-01-02T10:16:13+07:00"
+  },
+  {
+    "id": "news-ea5019a7fae1",
+    "title": "Văn Phú dự kiến thu 735 tỷ đồng từ chuyển nhượng cổ phần",
+    "summary": "Văn Phú dự kiến thu về 735 tỷ đồng khi chuyển nhượng toàn bộ 54,5 triệu cổ phần tại Công ty Cổ phần Dịch vụ Thương mại Bất động sản Tân Phú.",
+    "sourceUrl": "https://vnexpress.net/van-phu-du-kien-thu-735-ty-dong-tu-chuyen-nhuong-co-phan-5162572.html",
+    "sourceName": "VnExpress Bất Động Sản",
+    "category": "Đất đai",
+    "publishedDate": "2027-01-01",
+    "scrapedAt": "2027-01-02T10:16:10+07:00"
+  },
+  {
     "id": "news-fc593f82794e",
     "title": "Mua nhà trước khi đăng ký kết hôn, ly hôn có phải chia?",
     "summary": "Vợ chồng tôi mua chung cư khoảng 4 tỉ đồng trước khi đăng ký kết hôn một tháng, hợp đồng mua bán do chồng đứng tên, nhưng sổ hồng sau đó được cấp đứng tên cả hai. Tôi muốn hỏi khi ly hôn căn hộ có phải chia không?",
@@ -758,45 +798,5 @@
     "category": "Đất đai",
     "publishedDate": "2026-12-28",
     "scrapedAt": "2026-12-28T09:45:15+07:00"
-  },
-  {
-    "id": "news-d6575f8cb0a2",
-    "title": "Giá thuê nhà ở xã hội 8,1 triệu đồng/tháng cao hay thấp?",
-    "summary": "(Dân trí) - TPHCM đề xuất nhiều ưu đãi để phát triển nhà ở xã hội cho thuê, nhưng mức giá hơn 8,1 triệu đồng/tháng cho căn hộ 50m2 khiến không ít người thu nhập trung bình, thấp băn khoăn về khả năng chi trả.",
-    "sourceUrl": "https://dantri.com.vn/bat-dong-san/gia-thue-nha-o-xa-hoi-81-trieu-dongthang-cao-hay-thap-20261227161412637.htm",
-    "sourceName": "Báo Dân Trí - Bất Động Sản",
-    "category": "Đất đai",
-    "publishedDate": "2026-12-27",
-    "scrapedAt": "2026-12-28T09:45:17+07:00"
-  },
-  {
-    "id": "news-2727c39490af",
-    "title": "Diễn biến đáng chú ý trên thị trường bất động sản năm 2026",
-    "summary": "(Dân trí) - Theo Bộ Xây dựng, giá chung cư năm 2026 giảm khoảng 5-15%, trong khi nhà ở riêng lẻ và đất nền giảm 10-20%. Thị trường vẫn đối mặt khó khăn về thanh khoản, hàng tồn kho và lãi suất.",
-    "sourceUrl": "https://dantri.com.vn/bat-dong-san/dien-bien-dang-chu-y-tren-thi-truong-bat-dong-san-nam-2026-20261227075923688.htm",
-    "sourceName": "Báo Dân Trí - Bất Động Sản",
-    "category": "Đất đai",
-    "publishedDate": "2026-12-27",
-    "scrapedAt": "2026-12-28T09:45:17+07:00"
-  },
-  {
-    "id": "news-b9e8dd452305",
-    "title": "\"Bà trùm\" bất động sản bán đất 2 giá, chồng cũ che giấu doanh thu nghìn tỷ",
-    "summary": "(Dân trí) - Biết các giao dịch bất động sản có 2 mức giá, Phạm Hữu Đức vẫn ký hợp đồng chuyển nhượng, báo cáo tài chính và báo cáo thuế, giúp vợ cũ Phạm Thị Hường để ngoài sổ sách hơn 1.584 tỷ đồng doanh thu.",
-    "sourceUrl": "https://dantri.com.vn/phap-luat/ba-trum-bat-dong-san-ban-dat-2-gia-chong-cu-che-giau-doanh-thu-nghin-ty-20261227120804916.htm",
-    "sourceName": "Báo Dân Trí - Pháp Luật",
-    "category": "Thuế - Phí",
-    "publishedDate": "2026-12-27",
-    "scrapedAt": "2026-12-28T09:45:16+07:00"
-  },
-  {
-    "id": "news-aecc52c98396",
-    "title": "Hai giáo viên được “bà trùm” bất động sản Bình Dương nhờ ký hợp đồng 386 tỷ",
-    "summary": "(Dân trí) - Trong một lần đến thăm nhà bà Phạm Thị Hường, hai giáo viên được nữ đại gia bất động sản Bình Dương nhờ đứng tên ký hợp đồng chuyển nhượng quyền sử dụng đất với giá trị lên đến 386 tỷ đồng.",
-    "sourceUrl": "https://dantri.com.vn/phap-luat/hai-giao-vien-duoc-ba-trum-bat-dong-san-binh-duong-nho-ky-hop-dong-386-ty-20261227101942943.htm",
-    "sourceName": "Báo Dân Trí - Pháp Luật",
-    "category": "Đất đai",
-    "publishedDate": "2026-12-27",
-    "scrapedAt": "2026-12-28T09:45:16+07:00"
   }
 ]
